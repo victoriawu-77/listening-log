@@ -1,8 +1,78 @@
 {
  "title": "Listening Log / 视听日志",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "Lenny daily English listening routine + conversation summaries",
  "days": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "K5_ST-kMrvY",
+     "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
+     "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
+     "channel": "AI Engineer",
+     "duration": "约 16 分钟",
+     "published": "2026-11-27",
+     "slot": "day",
+     "summary": "Glean Assistant 的工程师 Chinmay Goyal 在 AI Engineer CODE 上讲：搜索助手里很多步骤——判断查询类型、选哪位专家来答、从候选里挑一条跟进建议、核对引用是否站得住——其实都是 bounded decision，不必让通用大模型又慢又贵地生成一段文本。他们把这类选择交给 TypeSafe 的决策模型 Jev：分类任务上，它大约达到自研微调模型 90% 的质量，又不用每次改标签就重新训练。专家路由比原来的 LLM 路由快约 8.1 倍；跟进建议的排序中位时延从 4.67 秒降到 0.67 秒（他们希望建议出现在回答后约 1.5–2 秒内），超时从 10.2% 降到 0.8%，能露出建议的轮次从 83% 升到 91%。他强调 Glean 会先用 golden eval，再在约 1500 人的内部实例里 soak 两周，然后才做客户 A/B。有 slides，不太偏底层。官方阅读版：https://ai.engineer/talks/K5_ST-kMrvY-stop-paying-llm-prices-yes-no-answers",
+     "why": "Happycapy 这类产品里，路由、下一步建议、要不要出示某个动作，都有时间窗口。建议晚了几秒，功能等于没出现——这期把「体验好不好」直接写成延迟数字。",
+     "difficulty": "中等偏低；语速清楚，带着 slides。会出现 bounded decision、soak、ranker、Jev，他都会用产品例子说明。",
+     "expressions": [],
+     "summary_quality": "full"
+    },
+    {
+     "id": "cYcYfM9Mvwo",
+     "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo",
+     "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
+     "channel": "AI Engineer",
+     "duration": "约 20 分钟",
+     "published": "2026-11-27",
+     "slot": "day",
+     "summary": "Cloudflare 集团产品经理 Michelle Chen 讲他们怎么变成 neolab。公司最初押注小模型、网络延迟会愈发重要，后来前沿模型反而变得很大，他们先学会在分布式网络上提供这些大模型；等 TypeSafe 的 Jev 这类快速决策模型出现，原来的小模型假设又派上用场，但 Jev 不开放托管，于是他们用一个周末（约 48 小时）训练了自己的决策模型 Clef，再用 Claric 把邮件、日志里的非结构化内容抽成带类型的字段。现场 demo 是排查一次失败的 CI：原先让 LLM 在 40 个工具里来回选；现在由 Clef Flash 先把工具收到 10 个，Claric 抽出 PR 号和日志字段，代码里把 API 调完，最后只把收好的问题交给大模型。她引用一次不依赖会场网络的对比：专用路径 9.2 秒，对照 17.2 秒，答案相同，成本和 token 也更低。有 slides 和现场 demo。官方阅读版：https://ai.engineer/talks/cYcYfM9Mvwo-why-cloudflare-became-neolab",
+     "why": "和上一期是同一件事的另一面——先分清哪一步是选择、抽取，哪一步才需要生成。Agent 产品如果把几十个工具整包丢给模型，既慢又贵，也更难设计成可预期的体验。",
+     "difficulty": "中等偏低；语速清楚，有 slides 和现场 demo。会出现 neolab、Clef、Claric、Workers AI，演示能帮你跟上。",
+     "expressions": [],
+     "summary_quality": "full"
+    },
+    {
+     "id": "DJ6TPvs9NWw",
+     "url": "https://www.youtube.com/watch?v=DJ6TPvs9NWw",
+     "title": "Message-Market vs Product-Market Fit | Founders Should Launch Broken Products | Juicebox Co-founder",
+     "channel": "20VC",
+     "duration": "约 61 分钟",
+     "published": "2026-11-28",
+     "slot": "night",
+     "summary": "Harry Stebbings 对话 Juicebox 联合创始人兼 CEO David Paffenholz。Juicebox 一开始是大学里的音乐发现应用（名字来自 jukebox），下载过 10 万+，但他们判断做歌单做不成足够大的生意，才转到招聘：帮公司找到人才并送进招聘流程。中间大约两年半只有他和联合创始人 Ishan 两个人，融资也就是 YC 轮的 40 万美元再加 YC 的 50 万美元；那段时间他是唯一的销售，产品演示也经常失败。他认为 message-market fit 和 product-market fit 不是一回事：一次发布如果让人想进一步了解、甚至对演示感到印象深刻，说明你提出的痛点是真的；但产品是否真正解决那个痛点，还要另说。有了前者也不能隔半年再交付——他主张即使还不完美也要马上让人用到。他们 2023 年 5 月第一次比较成功的发布，是他在 LinkedIn 上放的一段 Loom 风格演示，呈现的是「状态好的那天」能走通的流程。谈到增长指标时，他说 ARR per employee 在几乎所有情况下都是虚荣指标，真正要紧的是 ARR 增长。纯对谈，适合当音频。",
+     "why": "对 Happycapy 这类还在快速定形状的产品很实用——先验证你说的痛点有没有人在意，再尽快把能用的版本交出去，而不是等「完整」再发布。",
+     "difficulty": "中等；Harry 语速偏快，David 语速中等。创业、融资和销售词汇为主，几乎没有底层技术术语，当音频可以跟。",
+     "expressions": [],
+     "summary_quality": "full"
+    }
+   ],
+   "expressions": [
+    {
+     "en": "bounded decision",
+     "zh": "有限选项里的决定，不是生成一段开放文本。Chinmay 认为 AI 产品里很多步骤（分类、路由、挑选建议）都属于这一类。"
+    },
+    {
+     "en": "soak",
+     "zh": "先在公司内部环境里跑一段时间（Glean 是约两周、约 1500 人），用真实使用来改，再对外做 A/B。"
+    },
+    {
+     "en": "message-market fit",
+     "zh": "David 的用法：发布是否让人想了解更多，从而验证你提出的痛点是真实需求；这和产品是否真正解决那个痛点（product-market fit）是两步。"
+    },
+    {
+     "en": "ship immediately, even if it's broken",
+     "zh": "有了 message-market fit 也不能隔很久再交付。他主张马上让人用到，即使第一版还不完美。"
+    },
+    {
+     "en": "neolab",
+     "zh": "Michelle 用来指 Cloudflare 开始自己训练专用小模型（如 Clef），而不只是在网络上托管别人的大模型。"
+    }
+   ],
+   "day_assignment": "confirmed"
+  },
   {
    "date": "2026-11-28",
    "items": [
