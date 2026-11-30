@@ -1,8 +1,78 @@
 {
  "title": "Listening Log / 视听日志",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "Lenny daily English listening routine + conversation summaries",
  "days": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "id": "5hhlNHRVxB4",
+     "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+     "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+     "channel": "AI Engineer",
+     "duration": "约 12 分钟",
+     "published": "2026-11-28",
+     "slot": "day",
+     "summary": "Workday 的 Scott Roberts 讲：用户常常只是想看工资、请一天假，并不需要一个又慢又贵的 agent 循环去「想清楚」。他用 Jev 做快速的有限选择，让界面在用户还在打字时就识别意图，逐步填好一张操作卡片，而不是先补全句子。初期实验是 7 张卡片加一个聊天兜底，正确率约 96%；他说兜底是设计的一部分。第二段 demo 把同样的判断放进 DuckDB 查询，给合成简历打分（117 条大约 2.3 秒）。他明确说这些是合成数据上的探索，还没进生产，也可能不会进。官方阅读版：https://ai.engineer/code/2026/talks/scott-roberts",
+     "why": "Happycapy 这类产品里，很多事其实是认出下一步动作、并把界面准备好。反馈出现在打字过程中，还是提交后再等一份计划，体验完全不同。和昨天同一场会议的 Glean / Cloudflare 两期是同一件事的界面这一面。",
+     "difficulty": "中等偏低；语速清楚，有 slides 和 demo。会出现 System One / System Two、Jev、action card，他都会用请假、看工资的例子说明。",
+     "expressions": [],
+     "summary_quality": "full"
+    },
+    {
+     "id": "438fSpJ-FjE",
+     "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+     "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+     "channel": "AI Engineer",
+     "duration": "约 26 分钟",
+     "published": "2026-11-29",
+     "slot": "day",
+     "summary": "UC Berkeley 的 Frank Coyle 把 agent 看成两条传统的汇合：一边是会行动的 agent，一边是本体（ontology）——把一个领域里的实体、关系和规则写成共享的形式约定。他的核心说法是「里面用概率推理，外面用逻辑约束」，也称为 neurosymbolic AI。他认为 LLM 并不储存事实，幻觉是系统的一部分；真正让它难控的是循环。他把 agent loop 看成数据流图，把护栏插在步骤之间：工具执行前检查输入形状，执行后再检查输出是否合乎规则。现场讲了 Claude Code 的 hooks（包括 pre-tool use / post-tool use），以及用 Pydantic、SHACL、SPARQL 做校验。本体从统一术语和分类开始（他用「热狗算不算三明治」说明定义为什么重要），也可以复用 schema.org、FOAF 等现成本体。有 slides。",
+     "why": "Agent 产品不能只靠模型「看起来靠谱」。哪些动作允许发生、何时拦住一次不合规则的工具调用，本身就是产品规则，也会变成要不要提示、要不要改成确认的设计问题。",
+     "difficulty": "中等偏高；语速清楚，有 slides，但后半段会出现 ontology、SHACL、SPARQL、neurosymbolic 等术语。前面的比喻会好跟一些。",
+     "expressions": [],
+     "summary_quality": "full"
+    },
+    {
+     "id": "TbKkN1cesTo",
+     "url": "https://www.youtube.com/watch?v=TbKkN1cesTo",
+     "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+     "channel": "Dwarkesh Podcast",
+     "duration": "约 96 分钟",
+     "published": "2026-11-27",
+     "slot": "night",
+     "summary": "Dwarkesh Patel 对话 AI Futures Project 的 Daniel Kokotajlo（前 OpenAI）和 Google DeepMind 的 Ege Erdil。YouTube 标题是 An honest conversation about what's happening in AI。他本来以为会吵得很凶，结果两人的共识比预期多。主要分歧是：2029 年之前是否会出现智能爆炸、AI 比任何人类专家都更强——Daniel 认为概率高于 50%，Ege 大约 20%。两人都觉得这个数字差距在性质上并不大，无论哪一边，都需要一个说得通的计划；如果将来需要全球条约，也不该继续对抗中国。Ege 对在还没看到重大现实代价之前就暂停持保留，认为对齐更可能靠增量改进。Daniel 则认为多争取一年（例如把时间从 2027 推到 2028）能增加对齐进展，也让更多人认真对待即将发生的事。官方介绍：https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+     "why": "不一定直接帮你做产品界面，但能把眼下「接下来该怎么办」这场争论听清楚——两位研究者看的是同一领域，概率差一倍，却都认为现在还没有靠谱的计划。适合当音频；比日常建议的 90 分钟稍长，可以分两段听。",
+     "difficulty": "中等偏高；对谈语速中等，内容比较密，会有 intelligence explosion、alignment、pause 等词。口音不重，但论证比较绕，可以先看官方介绍再听。",
+     "expressions": [],
+     "summary_quality": "full"
+    }
+   ],
+   "expressions": [
+    {
+     "en": "autocomplete for actions",
+     "zh": "不是补全下一句，而是在用户打字时预测并填好要做的操作（比如请假卡片）。"
+    },
+    {
+     "en": "System One / System Two",
+     "zh": "Scott 借用这对说法：System One 是快而便宜的判断，System Two 是慢而贵的深思。他认为很多简单操作不该每一步都走 System Two。"
+    },
+    {
+     "en": "guardrails",
+     "zh": "护栏。Coyle 的用法是：把检查插在 agent 循环的步骤之间，在工具真正执行前后拦住不合规则的调用。"
+    },
+    {
+     "en": "neurosymbolic AI",
+     "zh": "他把「里面用概率模型生成，外面用逻辑和本体约束」的做法称为这类方法。"
+    },
+    {
+     "en": "intelligence explosion",
+     "zh": "智能爆炸。这期里指 AI 强到能加速自身研究、在较短时间内超过人类专家的那种快速跃迁。Daniel 和 Ege 对它在 2029 年前发生的概率判断不同。"
+    }
+   ],
+   "day_assignment": "confirmed"
+  },
   {
    "date": "2026-11-29",
    "items": [
