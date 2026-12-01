@@ -1,8 +1,78 @@
 {
  "title": "Listening Log / 视听日志",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "source": "Lenny daily English listening routine + conversation summaries",
  "days": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "id": "7DID1W1d7Pc",
+     "url": "https://www.youtube.com/watch?v=7DID1W1d7Pc",
+     "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+     "channel": "How I AI",
+     "duration": "约 32 分钟",
+     "published": "2026-11-30",
+     "slot": "day",
+     "summary": "Claire Vo 现场演示她最近真正在用的五套 AI 视频流程。她说前沿模型在通用软件工程上已经都做得不错，所以开始把精力放到视频上：用 Gemini 4 Neon 在 Antigravity 里把长录屏剪成有 punch-in 的竖屏短片（她为此从 GPT-6.2 Astra 换到了 Neon，并让模型按 waveform 对齐剪辑）；用 Claude Opus 5.5、Suno 和 HyperFrames，几乎不用手就把 ChatPRD 的 changelog 做成朋克风产品视频；再用 ElevenLabs 和 Fable 把 cxo.dev 的博客做成带角色动画的每周播客。另外还演示了给孩子做的自然拼读讲解，以及用 Claude Fable 5.2 做的只修脸、不用重拍的滤镜。官方介绍和逐字稿：https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+     "why": "你平时要做可播放的产品演示和短视频，这期把「剪短片、做发布视频、把文字变成可看的片子」拆成能跟着做的流程，比空谈模型排名更直接。",
+     "difficulty": "中等偏低；语速中等偏快，美式口音清楚，全程屏幕演示。会出现 Antigravity、HyperFrames、waveform 等工具名，看着画面容易跟上。",
+     "expressions": [],
+     "summary_quality": "full"
+    },
+    {
+     "id": "cjiIvQqN5eI",
+     "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
+     "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+     "channel": "AI Engineer",
+     "duration": "约 30 分钟",
+     "published": "2026-11-30",
+     "slot": "day",
+     "summary": "LangChain 产品经理 Sydney Runkle 讲：新一代个人 agent（她举了 Muse、Instinct 等例子）不再只等一句 prompt，而是对环境里的事件和日程做出反应，朝着更大的目标在后台推进。人的注意力变成稀缺资源，难处是达到她说的 Goldilocks level of proactivity：重要或需要批准时要叫你，噪声一多你就会把通知全部忽略——她自己的工作助理就有过因太吵而被直接无视的任务。她认为关键是两件事：memory（用既有先例做 memory seed，再用你的现场反馈和事后结果来学习；她把夜间整理记忆的过程叫做 dreaming），以及为快速审阅而设计的 UX——agent 应该出现在你已经在工作的地方（她自己大约 90% 的编码是在 Slack 里完成的），并随着信任增加逐步扩大自主权。现场有 slides。她会后写的同主题长文：https://www.langchain.com/blog/what-weve-learned-building-proactive-agents",
+     "why": "Happycapy 这类会在后台持续干活的产品，体验往往取决于：什么时候该打扰、审查界面好不好用、个人偏好和品牌规范怎么分开记。她用 LangChain 内部的设计 agent 举例：组织规范（品牌蓝、指定字体）和个人习惯（全小写）要同时被记住，但不能互相覆盖错。",
+     "difficulty": "中等；语速清楚，有 slides。会出现 proactive、memory seed、dreaming、progressive disclosure of autonomy，她都会用邮箱助理和设计 agent 的例子说明。",
+     "expressions": [],
+     "summary_quality": "full"
+    },
+    {
+     "id": "izuAcwXLDso",
+     "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+     "title": "Coding is solved: Now what do we do? | Simon Willison",
+     "channel": "Lenny's Podcast",
+     "duration": "约 74 分钟",
+     "published": "2026-11-29",
+     "slot": "night",
+     "summary": "Lenny Rachitsky 第二次对话 Simon Willison。Simon 做了 27 年工程师，他说过去一年工作的变化比此前整个职业生涯加起来都大：写代码这件事正在淡出，但判断做什么、值不值得做、性能和安全如何权衡，仍然是工程师的责任。他谈到自己现在所处的 AI mania（忍不住一直用 AI 做东西，哪怕并不真正需要），也说 agents 还没有 agency——想清楚要改变世界的什么、为什么要改、并推动它发生，仍然是人的事。完整拆解会由 Lenny 播客的专项 routine 来写。他本人的笔记：https://simonwillison.net/2026/nov/29/lennys-podcast/ 官方介绍：https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+     "why": "适合当音频。能帮你把「模型已经很会写代码之后，产品和设计还剩下什么判断」听清楚，不必等专项摘要也可以先听一遍。",
+     "difficulty": "中等；对谈语速中等，Simon 是清楚的英式口音。会有 prompt injection、agency、recursive self-improvement，但例子多，当音频可以跟。",
+     "expressions": [],
+     "summary_quality": "full"
+    }
+   ],
+   "expressions": [
+    {
+     "en": "Goldilocks level of proactivity",
+     "zh": "过犹不及的主动性：该叫你时叫你，不该吵时保持安静；太吵的话，人会把通知全部关掉。"
+    },
+    {
+     "en": "useful silence",
+     "zh": "有用的沉默。Sydney 的用法：代理对不值得打扰的事不喊你，本身也是一种正确判断。"
+    },
+    {
+     "en": "memory seed",
+     "zh": "在 agent 第一次为你工作前，先用已有材料（比如过往邮件）种下一份初始记忆，让它一开始就知道你的口吻和谁对你重要。"
+    },
+    {
+     "en": "AI mania",
+     "zh": "Simon 用来形容那种放下不了 AI、不停做东西、甚至做出自己并不需要的东西的状态。"
+    },
+    {
+     "en": "agency",
+     "zh": "这里指人特有的能动性：想清楚自己的位置、要改变什么、为什么要改，然后去推动。Simon 认为这是 agents 目前还没有的。"
+    }
+   ],
+   "day_assignment": "confirmed"
+  },
   {
    "date": "2026-11-30",
    "items": [
