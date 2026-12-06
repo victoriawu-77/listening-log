@@ -1,8 +1,78 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "id": "Hs6nyeN5-bw",
+          "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
+          "title": "Fighting Slop — Ankit Jain, Aviator",
+          "channel": "AI Engineer",
+          "duration": "约 23 分钟",
+          "published": "2026-12-04",
+          "slot": "day",
+          "summary": "Aviator 的 Ankit Jain 讲他们 9 人工程团队这一年的变化：每周合并的 PR 从约 100 个变成约 400 个，工作从「人写代码、AI 辅助」变成「主要是 AI 写、人来辅助」。他们试过 AI reviewer（机器人评论多是 nice-to-have，人反而在讨论决策）、先写规格再只看规格（规格很快过时，也没人检查实现是否还一致），以及提交前用 review skill 自检（能发现问题，但最后还是在读 diff）。他的判断是：代码审查主要不是为了找 bug，而是为了建立 mental model、做知识分享；人该盯的是意图、验收标准和决策，并把反复出现的意见写成规则，自己守住 guardrails。开场他也提醒，他们后来做出了相关工具，请带着怀疑听。",
+          "why": "Happycapy 也面对同样的问题——agent 写得很快，人要会判断「这能不能过」。23 分钟，有框架，也有他们踩过的坑。",
+          "difficulty": "中等。大会演讲，语速清楚，美式口音。PR、spec、diff、guardrails 这类词会反复出现，对照章节很好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "OU0iA4Xo3Xw",
+          "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+          "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+          "channel": "AI Engineer",
+          "duration": "约 61 分钟",
+          "published": "2026-12-04",
+          "slot": "day",
+          "summary": "Factory 的 Ross Cefalu 和 Dex Horthy 演示 Workstreams：你不再一条条下 prompt，而是跟一个 orchestrator 说目标和完成标准，由它把工作分给多个 Droid agent，在云端或本地机器上并行推进，再以 PR 交回来。Ross 把 orchestrator 比作可以对话的工程经理：人负责方向和脚手架，不必自己拆 PR、排顺序；需要时也可以更上手地介入单个 agent。官方章节里有共享上下文、自动化、用 semantic diff 做 PR walkthrough，以及把审查习惯写成 skills 和 lint 规则。片长略超 60 分钟，但屏幕演示很多，适合边看边想产品形态。",
+          "why": "这正是「把一件完整的事交给 agent，人还能继续掌舵」的产品演示，和 Happycapy 在想的数字同事很近。",
+          "difficulty": "中等偏上。工作坊对谈加现场演示，两个人轮流讲，workstream、orchestrator、sandbox 这类产品词较多，可按章节跳到演示部分。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "YjTriVKrMnI",
+          "url": "https://www.youtube.com/watch?v=YjTriVKrMnI",
+          "title": "Why New Chip Companies are Uninvestable & World Models Are Overrated with Richard Socher @ Recursive",
+          "channel": "20VC",
+          "duration": "约 59 分钟",
+          "published": "2026-12-05",
+          "slot": "night",
+          "summary": "Harry Stebbings 采访 Recursive Superintelligence 联合创始人兼 CEO、前 Salesforce 首席科学家 Richard Socher。官方章节从 recursive self-improvement（用 AI 改进 AI）讲起，再谈到开源与专项模型、基础设施是否有泡沫、AI 如何把过去只有少数人用得起的服务摊开，以及 agent 可能怎样冲击像 Amazon 这样的平台。标题里的两个判断也各有专门段落：新芯片公司很难投，以及他认为 world models 被高估。后半还谈到他错过 Cursor、投过 Perplexity，以及 AI 开销会不会超过工资。对谈不必盯着屏幕，适合睡前听。",
+          "why": "对「agent 会把钱花到哪、哪些方向被说热了」有一套明确判断，听完有助于给市场上的噪音做个过滤。",
+          "difficulty": "中等偏上。Harry 语速快，Socher 是研究员出身的创始人，RSI、pre-training、inference、world models 这类词比较密，但问题是一节一节抛出的，可以按章节跳着听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "workstream / orchestrator",
+          "zh": "Factory 的用法：你跟编排者说目标和完成标准，由它把任务分给多个 agent，而不是自己一条条下 prompt。"
+        },
+        {
+          "en": "intent and acceptance criteria",
+          "zh": "意图和验收标准。Ankit 用来写清「为什么改、怎样算做完」，避免只留下一份很快过时的规格。"
+        },
+        {
+          "en": "mental model",
+          "zh": "这里指对人来说，审查是为了在脑子里建立系统怎么运作的图景，而不只是找出 bug。"
+        },
+        {
+          "en": "recursive self-improvement (RSI)",
+          "zh": "用 AI 来改进 AI 自身。Socher 把它从改自己的 prompt，一直讲到模型能否改自己的训练和架构。"
+        },
+        {
+          "en": "world models",
+          "zh": "试图让模型获得对物理世界的通用理解。Socher 在这期里把这个方向评为被高估。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-05",
       "items": [
