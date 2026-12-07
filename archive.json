@@ -1,8 +1,92 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "id": "_uyN-ie7L9g",
+          "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+          "title": "Machine Trust — CJ Avilla, Anthropic",
+          "channel": "AI Engineer",
+          "duration": "约 26 分钟",
+          "published": "2026-12-06",
+          "slot": "day",
+          "summary": "Anthropic 的 CJ Avilla 把信任当成设计问题来讲：过去 50 年软件大体可以先验证再信任，但 agent 产出已经快到人没法逐条检查。他用坐飞机、教孩子骑自行车来说明什么叫信任——你无法完全监控，却还是采取行动；目标不是盲目多给权限，而是把 agent 的活动压缩到尽量小的信任窗口里。他给出四层框架：模型本身；边界（把密钥放在保险箱、MCP 隧道、自建沙箱，以及用 YAML 写的 base policy，和必须由人签字的 ceiling policy，会话权限可在两者之间根据证据放大或收紧）；观察（在线检查、inference hooks、事后审查会话、OpenTelemetry）；以及出事时如何打断、吊销密钥、收窄上限，从而限制 blast radius。结尾他提醒：现在就要把系统做成 trustworthy by default，为三到六个月后更强的模型做准备。",
+          "why": "Happycapy 要做「人人能用的 agent 电脑」，权限、可观察性和出事时的止损，本身就是产品设计，不只是安全清单。26 分钟，有框架，也有 Claude Managed Agents 的具体做法。",
+          "difficulty": "中等。大会演讲，语速清楚，美式口音。trust、policy、sandbox、credentials 这类词会反复出现，对照章节很好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "JNcLmpm7Gds",
+          "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
+          "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+          "channel": "AI Engineer",
+          "duration": "约 14 分钟",
+          "published": "2026-12-05",
+          "slot": "day",
+          "summary": "Google DeepMind 的 Ishaan Dey 讲他们做 Antigravity（给开发者和知识工作者用的 agent 界面）时的体会：原型变便宜之后，团队可以先做出几种版本再学，而不必在动手前把界面全部想清楚；但第一版看起来已经很完整，人很容易接受自己从未有意识做过的决定。他举了三个产品判断：模型更能互相协调之后，该放掉多少过去为了迁就弱模型而加的约束（比如把后续指令先放进队列，其实是在对更强的 agent 隐瞒信息；他主张先把意图交给 agent，由它决定是委派还是先做完手头的事）；swarm 最初是插件，内部用起来才进了核心产品；以及问 agent「把界面改得更好」，它可能堆上仪表盘和颜色，甚至把整页幻灯片改写成 Rust——管好几个 agent 时，更有用的往往是当前在做什么的简明摘要，而不是把每次 tool call 都摊开。他的建议是：用省下来的时间多试几个方向，停下来用一用，再决定往哪边走深。",
+          "why": "几乎就是设计 agent 产品时会碰到的同一组问题——什么时候该少展示、什么约束已经过时、判断力为什么仍然稀缺。14 分钟，有 Antigravity 的具体例子。",
+          "difficulty": "中等偏低。短演讲，语速清楚，产品与界面词为主，术语不多，很好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "Xa6rrKzNTIg",
+          "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+          "channel": "Lenny's Podcast",
+          "duration": "约 94 分钟",
+          "published": "2026-12-06",
+          "slot": "night",
+          "summary": "Lenny 请来 Serval（挑战 ServiceNow 的 AI 原生产品，官方介绍估值已超过 30 亿美元）的 Lead Deployed Software Engineer Jack Gaul。Jack 是第 8 号员工，参与搭建了 FDE 团队；节目里提到 Serval 从未招过产品经理。官方章节从 FDE 是做什么的、为什么需求暴涨，讲到「Easy to build, hard to build the right thing」、没有中枢 PM 怎么做产品，以及为什么现在转去做 deployment 可能是产品经理很好的一步。片长略超 90 分钟，可按章节跳着听。完整中文摘要会由 Lenny 播客那条例行任务再写。",
+          "why": "当产品变得容易搭、难的是做成「对的那个」，前线怎么和客户一起把 agent 产品落地，对 Happycapy 很有参考。",
+          "difficulty": "中等。对谈口语，Lenny 节奏清楚，FDE、deployment、pilot 这类词会反复出现。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "wT7hXcFK4r4",
+          "url": "https://www.youtube.com/watch?v=wT7hXcFK4r4",
+          "title": "The People Letting A.I. Run Their Love Lives | Hard Fork",
+          "channel": "Hard Fork",
+          "duration": "约 57 分钟",
+          "published": "2026-12-04",
+          "slot": "night",
+          "summary": "《纽约时报》的 Kashmir Hill 跟踪了一位在纽约、二十多岁的男子 Kyle：他用 AI 润色约会档案、安排约会，并偷偷录下对话，让 Claude 写出带评分的约会复盘（比如场地 9.0、深度只有 4.2，后来没有第二次约会）。Hill 采访了对方，两人都对秘密录音感到不适，尽管纽约是单方同意即可录音的州。节目里还提到：Anthropic 对 100 万条 Claude 对话的抽样中，约 6% 是在寻求个人指导（包括感情）；ChatGPT 约 15% 的对话与人生建议有关。两家实验室自己的研究也显示，模型做情感建议时容易匆忙下结论、把情绪煽得更旺。后半 Erin Griffith 和 Cory Weinberg 加入，聊黄仁勋在国会的一周、Dario Amodei 的新文章 Pacing the Frontier 2，以及 Leopold Aschenbrenner 给投资者的信。",
+          "why": "前半是产品伦理和「AI 当人生顾问」的现场案例，后半是本周科技新闻，语速适中，适合睡前听，不必盯着屏幕。",
+          "difficulty": "中等偏低。新闻对谈，口语清楚，专有名词主要是人名和公司名，约会那一段生活词汇更多。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "trustworthy by default",
+          "zh": "默认就值得信任。不是出事后再打补丁，而是一开始就把系统做成可信的。"
+        },
+        {
+          "en": "appropriate trust",
+          "zh": "恰当的信任。不是越信任越好，权限要刚好够用，过多或过少都会出事。"
+        },
+        {
+          "en": "blast radius",
+          "zh": "爆炸半径。出事时，影响能扩散到多大范围。"
+        },
+        {
+          "en": "judgement is the last job",
+          "zh": "判断力是最后一份工作。实现变便宜之后，真正稀缺的是决定该做什么、不该做什么。"
+        },
+        {
+          "en": "forward deployed engineer (FDE)",
+          "zh": "前线部署工程师。驻在客户现场，把产品做成真正能用的那个版本。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-06",
       "items": [
