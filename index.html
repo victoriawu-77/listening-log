@@ -817,9 +817,93 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "id": "AnUH-wLTizU",
+          "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+          "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+          "channel": "AI Engineer",
+          "duration": "约 16 分钟",
+          "published": "2026-12-07",
+          "slot": "day",
+          "summary": "Google DeepMind 的 Philipp Schmid 讲他大约每半年从零重建一遍 coding agent harness 的实验：过去常见的是 10–20 个专用工具（读文件、改文件、规划、待办）外加很长的 system prompt；现在他只给模型一个 Bash 工具，让它在干净的 subshell 里跑命令，超时后返回 handle、进程号和日志路径，规划与记忆都落在文件系统上，必要时还能用 Bash 再调起自己。他在约 350 个 coding / 知识工作 / 终端任务上对比了四套 harness：只看正确率，几套差不多；但看每任务的 token 和美元成本，Bash（再加一个让模型能看图的 view media）明显更便宜，缓存命中也更高。更强的模型会在一次 Bash 调用里串起更多命令（Carbon 大约 2.2–3.7 条，Flash 只有 1.3–1.8），所以「越强的模型越不需要厚 harness」。他提醒：以后评估别只看 accuracy，还要量 token efficiency；趋势可能再走向 Code Mode（写 TypeScript/Python），MCP 的结构化输出也有助于安全代理。结尾一句：给模型一台电脑，而不是一箱工具。",
+          "why": "Happycapy 要做人人能用的 agent 电脑，工具该多还是该少、怎么量成本，正是产品设计问题。16 分钟，有评测数字，也有「删掉 90%」的具体做法。",
+          "difficulty": "中等。大会演讲，语速清楚，略带德语口音。harness、token、Bash、Code Mode 会反复出现，对照章节很好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "Bg-lonhuqQ8",
+          "url": "https://www.youtube.com/watch?v=Bg-lonhuqQ8",
+          "title": "We built an AI basketball coach with Claude Code",
+          "channel": "How I AI",
+          "duration": "约 41 分钟",
+          "published": "2026-12-07",
+          "slot": "day",
+          "summary": "Claire Vo 请来 Hoopsalytics 联合创始人 Bill Dettering 和 Mike Murphy：他们先有 PHP/MySQL 的篮球数据产品（约 120 个数据点），再用 Claude Code 叠上 AI 助理教练。节目里演示了如何把教练专长写进 prompt（例如 Mike 的 three R’s：room、rhythm、range），把 box score 变成球探报告、阵容建议和个性化投篮练习计划；也演示了他们用 OpenRouter 对比模型。有个关键细节：数据里 pace 越高代表越慢，模型若没读懂定义会读反——说明「有结构化数据」不等于「模型懂指标」。Bill 对阵容建议的态度是：不一定照做，但多一种看法。Claire 九岁儿子 Henry 用 Claude + Gamma 做了给教练的简报，初版却像在叫队友「多像我一样投」；Claire 改成互学框架后才适合给人看。Bill 提醒要警惕 cognitive surrender：报告写得流利，仍要人检查。",
+          "why": "几乎是 Happycapy 会碰到的同一套产品问题：领域词表、证据闭环、以及 AI 输出何时该当第二意见。有屏幕演示，适合白天看。",
+          "difficulty": "中等偏低。对谈口语，Claire 节奏清楚；篮球词多，但产品思路很好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "PJl4T1vZ-nI",
+          "url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI",
+          "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
+          "channel": "20VC",
+          "duration": "约 90 分钟",
+          "published": "2026-12-07",
+          "slot": "night",
+          "summary": "Harry Stebbings 请来 Future Ventures 的 Steve Jurvetson（SpaceX / Tesla 早期投资人与前董事）。开场他把训练 AI 比作带青少年：复杂训练产物内在难分解，硬对齐会伤推理能力；他甚至做思想实验说——若对齐真能完美做到，威权体制可能对齐出更多「听话」的 AI，那结果未必更好。能源与选址上，他谈到 NIMBY，以及深海、地热、太空数据中心等绕开后院的路径。投资上他强调 process advantage（持续变快的过程优势），把 Google 看作 superintelligence 赛道上的 sleeper；谈到 OpenAI 时，他犹豫是否把它放进「可能活下来」的短名单，理由更多是人与进步斜率，而不只是当下产品。后半还谈到为何他认为优秀工程师未必愿去 Meta、以及他对 Elon / Gwynne Shotwell 的观察。片长约 90 分钟，可按章节跳着听。",
+          "why": "睡前听：对齐、人才、谁可能活下来——对看清 agent 时代大厂与实验室格局很有用，不必盯着屏幕。",
+          "difficulty": "中等。对谈口语偏快，Harry 会打断；alignment、process advantage、data center 等词会反复出现。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "ml0IsJkoBsw",
+          "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+          "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+          "channel": "No Priors",
+          "duration": "约 38 分钟",
+          "published": "2026-12-03",
+          "slot": "night",
+          "summary": "Elad Gil 请来 Lumaril 联合创始人 Ben Duffield 与 Mark Elliot（曾参与搭建 Palantir Foundry）。他们不做「把工厂全换掉」的叙事，而是接上现有传感器、摄像头和 ERP，用面向客户的强化学习模型向最好的人类操作员学习，再超越他们——节目里提到一座粮食筒仓在不添新设备的情况下，吞吐量大约提升 20%。他们还谈到熟练操作员退休带来的知识交接危机、为何按产量收费而不是卖软件、从 Palantir 留下与丢掉什么，以及为何公司走 forward deployed。结尾他们批评一种 AGI 幻想：自建工厂很炫，但真正的问题是——谁来操作？",
+          "why": "agent 落地到物理世界时，产品往往是「驻场 + 跟产量绑定」，和纯聊天产品很不一样；38 分钟，节奏适合睡前。",
+          "difficulty": "中等偏低。对谈清楚，工业与制造词为主，术语不多。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "give the model a computer, not a toolbox",
+          "zh": "给模型一台电脑，而不是一箱工具。少造专用工具，让它在完整环境里自己组合动作。"
+        },
+        {
+          "en": "token efficiency",
+          "zh": "Token 效率。任务做对还不够，还要看花了多少 token / 多少钱。"
+        },
+        {
+          "en": "models will keep eating the harness",
+          "zh": "模型会不断「吃掉」harness。模型变强后，过去加在外面的脚手架会显得多余。"
+        },
+        {
+          "en": "cognitive surrender",
+          "zh": "认知投降。因为报告写得流畅，就放弃检查——这很危险。"
+        },
+        {
+          "en": "process advantage",
+          "zh": "过程优势。看的不是某一时刻的产品位置，而是公司能不能持续更快地进步。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-07",
       "items": [
