@@ -817,9 +817,79 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "id": "qXQ1WzNxicE",
+          "url": "https://www.youtube.com/watch?v=qXQ1WzNxicE",
+          "title": "Noah Levin - The new way Figma builds Figma (in Figma)",
+          "channel": "Dive Club",
+          "duration": "约 61 分钟",
+          "published": "2026-12-08",
+          "slot": "day",
+          "summary": "Figma 设计副总裁 Noah Levin 向主持人 Ridd 演示 Figma 设计团队最近三个月的变化：设计师用 code layers（画布上可运行的代码原型）做高保真原型，直接放进 crit 文件和静态设计并排讨论；团队每晚让一群 agent 对比生产环境，自动生成一个轻量版 Figma「prototyping playground」，早上打开就能拖出来试想法，Noah 估计它和真实产品有六七成的接近度。关于保真度，他不太看好线框：「原型保真度越高，反馈的保真度越高」；团队里有设计师会在 crit 文件顶部放一张小图，标明当前处在探索、打磨还是结构阶段，以及想要哪种反馈。他也谈到 prompt 和直接操作的分工：团队大约 40% 用 prompt，但 prompt 容易让人同时开好几个任务、丢掉 flow。后半他提出「上一道坎是做东西太慢，下一道坎是决定做什么」，还介绍了 Figma 新成立的 model design 团队怎么用画布做视觉 eval。",
+          "why": "几乎整集都在屏幕上演示 Figma 内部怎么用 AI 做原型、crit 和 eval，对设计师最直接；「做东西便宜之后，怎么决定做什么」也正是 AI 产品团队会碰到的问题。",
+          "difficulty": "中等。对谈口语，两人语速适中；有屏幕演示，看着画面更好跟。code layers、crit、playground、fidelity 会反复出现，中间夹着几段广告。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "RgKcyG61-3Y",
+          "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+          "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "channel": "Latent Space",
+          "duration": "约 24 分钟",
+          "published": "2026-12-08",
+          "slot": "day",
+          "summary": "swyx 在 AI Engineer CODE 现场和 Apify 联合创始人兼 CEO Jan Čurn 聊 agentic commerce。Apify 是给 AI 用的工具市场，约 10 万个工具（他们叫 actors），大多由社区开发者做，主力仍是网页抓取；10 月付给创作者超过 200 万美元，是一年前的四倍，ARR 约 8000 万美元、正向 1 亿靠近。Jan 说现在大家还是给 agent 固定的 API key，而不是钱包：x402 全球月流水约 150 万美元，Stripe 和 Tempo 的 MPP 只有约 1500 美元，基本还是原型。他认为要让 agent 完成更长、更复杂的任务，迟早要给它们钱和「经济自主权」；但 Apify 的工具常按结果或算力计费，事前不知道一次任务多少钱，要接进 agent 支付协议并不简单。他也说，软件越来越好写，真正的瓶颈正在变成 distribution（分发）。",
+          "why": "agent 调用工具、按用量付费、一个 key 解锁大量服务，是 agent 产品要设计的基础设施；24 分钟，YouTube 版 11:21 有 agent 为 Luma 抓取工具付款的演示。",
+          "difficulty": "中等。对谈口语，Jan 带捷克口音，常重复词语。marketplace、API key、agentic payments、x402 会出现，好在篇幅短。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "WyVzilBvNuw",
+          "url": "https://www.youtube.com/watch?v=WyVzilBvNuw",
+          "title": "Turn Your AI Vibe Checks Into Evals",
+          "channel": "Every",
+          "duration": "约 32 分钟",
+          "published": "2026-12-08",
+          "slot": "night",
+          "summary": "Every 的 Mike Taylor 在 Thesis: 2027 讲怎么把「这个模型感觉更好」变成能反复跑的测试。他用同一个真实工作任务（做一份讲解 Compound Engineering 的幻灯片）对比多个模型生成的版本，说明 vibe check 要固定任务清单，不然每次测的东西都不一样。他把 eval 分成三类：人工 vibe check（准，但慢且贵）、让模型当裁判（LLM-as-judge）、代码检查。演示里他用一个 ASCII 艺术「工厂」：用语音说出喜欢或不喜欢，AI 把这段反馈变成一条条 check，新版 skill 再在历史案例上回放、算通过率。他也提醒优化容易过拟合：为了让猫「像猫」，检查写进了尖耳朵和胡须，结果下一只睡着、脸埋起来的猫也被强制画出了脸。所以人不必一直待在对话循环里，而是在外圈（outer loop）保存记录、找出和现实的差距、改进系统；他说「reality is the ultimate eval」。",
+          "why": "做 AI 产品时，怎么把「品味」沉淀成可复用的检查，是评估 agent 输出质量的核心问题；32 分钟，有幻灯片演示，睡前只听也能跟上。",
+          "difficulty": "中等偏低。Mike 是英国口音，语速适中，讲解有条理。vibe check、evals、overfitting、outer loop 会反复出现。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "the higher fidelity the prototype, the higher fidelity the feedback",
+          "zh": "原型越接近成品，得到的反馈越靠谱。低保真时大家容易口头同意，真看到细节才发现问题。"
+        },
+        {
+          "en": "the first hurdle was it took a long time to make stuff; the next hurdle is it takes a long time to decide what to make",
+          "zh": "上一道坎是做东西太慢，下一道坎是决定做什么太慢。做出来变便宜后，选择本身成了新难题。"
+        },
+        {
+          "en": "economic autonomy",
+          "zh": "经济自主权。让 agent 有自己的钱包、自己决定怎么花钱，而不只是拿着固定的 API key。"
+        },
+        {
+          "en": "every correction becomes a check",
+          "zh": "每一次纠正都变成一条可重复运行的检查。把口头的品味记下来，下次就能自动验证。"
+        },
+        {
+          "en": "reality is the ultimate eval",
+          "zh": "现实才是最终的评估。测试只是对真实需求的近似，最终要看在真实使用中表现如何。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-08",
       "items": [
