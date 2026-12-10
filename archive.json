@@ -1,8 +1,78 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "id": "GURwzKssTnk",
+          "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
+          "title": "AFK Engineering (Part 1): From Terminal to Remote Agents — Ivan Leo, Google DeepMind",
+          "channel": "AI Engineer",
+          "duration": "约 29 分钟",
+          "published": "2026-12-09",
+          "slot": "day",
+          "summary": "Google DeepMind 的 Ivan Leo（此前在 Manus 做 agent harness）在 AI Engineer 的 AFK Engineering 工作坊第一部分，讲怎么把「反复给 coding agent 贴上下文」变成一套系统。他的核心判断是：模型产出你不满意，常常不是它写不出来，而是「它的 definition of good 和你的不一致」，所以要学会「codify your taste」，把每次纠正沉淀成 skills、lint 和 hooks，让检查在模型说「做完了」之前自动跑。他演示了在 Antigravity 里每天结束开转录口述当天做了什么、卡在哪，攒成模型以后能查的 markdown 记录；还让模型抓取他发给同事的消息和邮件，学他的写作风格做成 writing skill。他也展示了云端远程项目和每日自动化（比如早上汇总日历、给出当天重点），以及一个能操作他本机 Chrome 的浏览器扩展。",
+          "why": "怎么把品味和反复出现的纠正固化成 agent 能反复执行的流程，是做个人 agent 产品绕不开的设计问题；全程有应用界面和演示，适合白天看。",
+          "difficulty": "中等偏难。Ivan 语速偏快，口语填充词多，偶尔跳话题。harness、skills、hooks、lint、remote agents 会反复出现，看着屏幕演示更好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "ly7cXmnB1-Y",
+          "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+          "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+          "channel": "a16z",
+          "duration": "约 24 分钟",
+          "published": "2026-12-08",
+          "slot": "day",
+          "summary": "梦工厂联合创始人、前迪士尼影业负责人 Jeffrey Katzenberg 和 a16z 对谈。他说看到一段 AI 生成的动画场景时，找回了当年第一次看皮克斯短片《Luxo Jr.》的兴奋，但也认为「能 prompt 出 5 秒，就能 prompt 出一部电影」的说法不对，reasoning 和 creativity 听起来像一回事，其实不是。他讲了《玩具总动员》差点没拍成的内幕：迪士尼动画负责人 Roy Disney 反对，是 Michael Eisner 看完故事板后说「去做吧，Roy 我来应付」。他批评整个 AI 行业「miserable storytellers」，叙事跑偏、吓人；主张「这不是 AI 拍电影，而是 AI 工具帮艺术家拍电影」，一部大厂动画现在要 1.5 亿到 2.5 亿美元，成本降下来后每年动画长片可能从约 5 部变成 25 部。弥合科技圈和好莱坞的分歧，他认为要「show people and not tell people」，同时必须解决挪用、授权同意和报酬问题。",
+          "why": "从创意行业老将的角度讲 AI 工具怎么改变创作成本和谁能做内容，对设计工具和创意类 AI 产品的定位、叙事都有参照。",
+          "difficulty": "中等。访谈形式，Katzenberg 语速不快但句子长、爱讲往事，夹着不少好莱坞人名。storytelling、consent、compensation 会出现。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "qnMXWDf4_lQ",
+          "url": "https://www.youtube.com/watch?v=qnMXWDf4_lQ",
+          "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
+          "channel": "Every",
+          "duration": "约 32 分钟",
+          "published": "2026-12-09",
+          "slot": "night",
+          "summary": "Every 的 Natalia Quintero 在 Thesis: 2027 主持，和 Sequoia 合伙人 Lauren Reeder、Walleye Capital CEO 兼 CIO Will England 讨论「今天的 AI 估值要成立，需要什么为真」。Will 同意「几乎肯定在泡沫里」，但「泡沫不是均匀分布的」，要下功夫分清哪些是真的；他习惯看结果的分布而不是单点估计，并提醒就算对现实判断正确，时机错了在金融资产上照样会亏钱。他认为编程和数学这类可验证的封闭系统进展快，但不能直接外推到物理世界和生物。Lauren 则认为模型很会写代码，这种能力能延伸到机器人控制系统等软件之外；她投早期公司时看创始人有没有独特洞察，并认为 Harvey 这类从客户问题倒推的应用公司，正在弥合技术和实际使用之间的 diffusion gap。Will 还提到，美国未来五年预计把约 3.5% 的 GDP 投入这轮 AI 建设，比公路、电力等大多加起来还多，回报从哪来并不确定。",
+          "why": "一级市场和二级市场对「AI 泡沫」的不同算法，有助于判断哪些 AI 应用真的被用户用起来了。",
+          "difficulty": "中偏难。Will 口语跳跃、爱开玩笑，金融词较多（bubble、terminal value、priced in、distribution of outcomes）；Lauren 表达更清楚。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "codify your taste",
+          "zh": "把品味写成规则。把你不喜欢模型的地方记录下来，变成 skills、检查或规则，让模型每次都能参照。"
+        },
+        {
+          "en": "its definition of good is not aligned with yourself",
+          "zh": "它心里「什么叫做好」和你的标准不一致。产出不满意，常常不是模型不会做，而是标准没对齐。"
+        },
+        {
+          "en": "you got to show people and not tell people",
+          "zh": "要做给别人看，而不是讲给别人听。Katzenberg 认为弥合 AI 圈和创意圈的分歧，靠拿出作品，而不是说服。"
+        },
+        {
+          "en": "we are almost certainly in a bubble ... but it's not evenly distributed",
+          "zh": "几乎肯定在泡沫里，但泡沫不是均匀分布的。整体过热不代表每一家都虚，要分辨哪些是真的。"
+        },
+        {
+          "en": "you can be right ... and still lose a lot of money ... if you get the timing wrong",
+          "zh": "方向看对了，时机错了照样可能亏大钱。判断趋势和判断价格是两件事。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-09",
       "items": [
