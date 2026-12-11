@@ -1,8 +1,92 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "id": "BSh9_j5MtOA",
+          "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+          "channel": "Latent Space",
+          "duration": "约 36 分钟",
+          "published": "2026-12-10",
+          "slot": "day",
+          "summary": "Latent Space 和 Syntax.fm 的 Scott Tolinski 在 AI Engineer CODE 现场，和 Lovable 联合创始人兼 CTO Fabian Hedin 对谈。Fabian 讲 Lovable 从只能做简单前端原型，扩展到全栈、托管、数据库、支付和营销分析，思路是找出用户卡住的摩擦再逐个去掉。他说 Lovable 已经能让上百个 agent 并行探索同一个问题，再合并成一个方案，但前提是能验证结果：编译通过很容易判断，用户是否真的获得价值、是否愿意付钱则难得多。谈到 AI 生成的网站都长一个样，他说一种风格刚出现时不算 slop，用的人多了、看得出没花心思才变成 slop；Lovable 让设计团队对初始生成做大量评测，在用户没有明确偏好时给出更有主见的方向。他还提到早期曾为未来的模型过度投入一套系统，之后的建议是「build for what works today」，并且为了适配不同模型，反而拆掉了不少针对单一模型的 harness 优化。",
+          "why": "既讲 vibe coding 产品背后的 agent 工程，也讲生成界面为什么千篇一律、怎样用设计系统守住品质，还有 drafts 这种并排试多个方向的交互，对做 AI 产品和设计都有直接参照。",
+          "difficulty": "中等。三位都是工程师，语速适中，但口语填充词多，会聊到 harness、fork、drafts、evals、RAG 等技术词；YouTube 版有幻灯片和演示画面，看着更好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "keqwPfcIDgU",
+          "url": "https://www.youtube.com/watch?v=keqwPfcIDgU",
+          "title": "Who’s actually using AI at work? Ask Claude Code",
+          "channel": "How I AI",
+          "duration": "约 39 分钟",
+          "published": "2026-12-09",
+          "slot": "day",
+          "summary": "Claire Vo 请 Metaview 的 Nick Mayhew 演示他们怎么看清全公司到底怎么用 AI。两年前 Metaview 的内部追踪靠一份只有一个人真正懂的总表，后来 ops 团队和财务负责人用 Claude Code 把数据搬进分析数据库，再套一层 MCP 和说明数据含义的 skills，任何人都能用自然语言提问。Nick 现场查询显示过去一周 88% 的员工至少用过一种 AI 工具，还能按部门、按工具（Claude Chat、Claude Code、Cowork）拆开并继续追问，并展示了按周统计的采用率看板。他还介绍了内部 Slack coding agent Rook（超过 3,500 次会话、1,600 个合并 PR），认为自己动手做 agent 能按工作流定制，也能把经验用到给招聘人员做的产品上。谈到成本，他说 2027 会是 agent 优化之年，但要先让大家用起来，再考虑按任务把请求路由到更便宜的模型。",
+          "why": "全程共享屏幕，看得到自然语言查数据、看板和 Slack agent 的真实界面；非工程师用 Claude Code 自己搭数据工具、以及先普及再控成本的思路，对 AI 产品的采用和定价讨论很有参考价值。",
+          "difficulty": "中等。Claire 和 Nick 语速都不快，对话轻松，夹着玩笑；MCP、skills、adoption、token spend 等词会反复出现，配合屏幕演示不难跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "NDv2pe5dN9w",
+          "url": "https://www.youtube.com/watch?v=NDv2pe5dN9w",
+          "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+          "channel": "No Priors",
+          "duration": "约 49 分钟",
+          "published": "2026-12-10",
+          "slot": "night",
+          "summary": "No Priors 的 Elad Gil 和 Sarah Guo 对话 Cognition 联合创始人兼 CEO Scott Wu，聊 Devin 两年做到 13 亿美元收入之后的判断。Scott 认为 AI 不会消灭软件工程岗位：2000 年前后全球软件工程师不到一百万，现在约 3,500 万，因为软件更好做了，要做的东西也更多。他提到 Citibank 在 2026 年把外包支出削减了 30%，并认为「SaaS 末日」的说法有点过头，不过迁移成本下降后，用户更容易换到更好的产品。安全方面，他说现有软件里有大量漏洞，个人黑客如今能有两年前国家级的攻击能力，这是一场和时间的赛跑；长期他偏乐观，但中间会有一段混乱期。他还提出「intelligence saturation」：很多任务的智能已经够用，剩下的瓶颈更多是组织的变革管理和现实世界的限制。",
+          "why": "从 coding agent 公司 CEO 的角度讲企业客户怎么用 agent、模型无关策略和安全风险，适合了解 agent 产品的商业化现状。",
+          "difficulty": "中等。访谈节奏平稳，Scott 说话偏慢、常有停顿和重复；security、vulnerability、recursive self-improvement 等词会出现，纯听也能跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "Ylu2hXJCAlw",
+          "url": "https://www.youtube.com/watch?v=Ylu2hXJCAlw",
+          "title": "How to Future-Proof Your Career in the Age of AI",
+          "channel": "Every",
+          "duration": "约 31 分钟",
+          "published": "2026-12-10",
+          "slot": "night",
+          "summary": "Every 的 Natalia Quintero 在 Thesis: 2027 和微软负责内部 AI 转型的 Katy George 对谈。Katy 说微软总结了内部 100 多个 AI 转型案例，最大的教训之一是「给大家 AI 工具不等于完成了 AI 落地」：Copilot 推给整个销售团队时，使用率先升后跌到几乎为零，因为人们看不到它怎么帮自己把工作做得更好。后来工程师、流程专家和懂业务的销售一起梳理工作流，做出贴合实际工作的提示和 agent。她认为微软没法保证任何人的岗位不变，但可以帮人「future-proof your career」，办法是让员工参与重新设计自己的工作。她介绍了三周的 Camp Air 训练营，第一天就让产品、设计、工程「leave your discipline at the door」，都变成 builder；她也强调专业能力仍然重要，角色会变得更 T 型。",
+          "why": "讲清楚 AI 工具发出去之后，为什么还要围绕真实工作流重新设计流程和协作方式，对理解企业怎么真正用起 AI 产品有帮助。",
+          "difficulty": "中偏易。现场对谈，Katy 语速平稳、表达清楚；change management、workflow、T-shaped 等管理类词汇较多，技术术语少。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "it wasn't slop when it started",
+          "zh": "一种风格刚出现时并不算「slop」。用的人多了，看得出没花心思，才被当成敷衍的 AI 产物。"
+        },
+        {
+          "en": "build for what works today",
+          "zh": "为当下真正能用的能力来做产品。Fabian 反思早期为未来模型过度投入，认为先抓住今天模型的能力更重要。"
+        },
+        {
+          "en": "build the playground for people to go explore",
+          "zh": "给大家搭一个可以自由探索的场地。给非工程师工具和护栏，让他们自己动手，而不是事事找工程师。"
+        },
+        {
+          "en": "giving people access to AI is not AI implementation",
+          "zh": "给大家 AI 工具，不等于完成了 AI 落地。还要把 AI 接进真实工作流，人们才会持续用。"
+        },
+        {
+          "en": "leave your discipline at the door",
+          "zh": "把你的职能身份放在门外。微软训练营第一天就让产品、设计、工程师都把自己当成 builder。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-10",
       "items": [
