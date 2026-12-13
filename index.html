@@ -817,9 +817,79 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "id": "PEkRWqhBbl4",
+          "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
+          "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
+          "channel": "AI Engineer",
+          "duration": "约 16 分钟",
+          "published": "2026-12-12",
+          "slot": "day",
+          "summary": "Factory 核心 agent 团队负责人 Luke Alvoeiro 讲他们怎样从 Missions 转向 Workstreams。他认为用好 coding agent 的团队不是第一天就交出最多工作，而是一个检查点一个检查点地逐步放开自主权。Missions 默认用户能事先规划好一切，执行中缺少和 agent 的互动界面；对抗式审查让任务范围从约 60 个功能膨胀到 200 多个，成本和时间随之上升；上下文也只留在一个人手里。Workstreams 是一个长期目标和支撑它的 agent 团队，配有身份、运行环境和共享记忆：agent 从 Slack、Sentry 等信号里收集和去重需求，先写 spec 给人确认，再开 PR 直到可以合并。自主权分 L1 到 L4，L1 在 spec、PR 和合并前都等人审查，L4 默认自动合并，是否升级取决于实际产出质量。他还说，放到 L4 的标准类似自动驾驶上路：AI 写的改动出问题的比例低于人类写的，才让它自动合并。",
+          "why": "把 agent 产品里「人在哪些环节确认、何时放权」讲得很具体，从 Missions 的 UX 问题到 Workstreams 的分级自主，对设计 agent 的信任和控制体验很有参考。",
+          "difficulty": "中等。Luke 语速适中，是大会演讲口吻；workstream、orchestrator、spec、PR、sandbox、autonomy level 等工程词较多，配合幻灯片更容易跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "RN0RgOeBXNE",
+          "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+          "title": "The Two Things That Changed in AI This Year",
+          "channel": "a16z",
+          "duration": "约 56 分钟",
+          "published": "2026-12-11",
+          "slot": "day",
+          "summary": "a16z 的 Erik Torenberg 和科技分析师 Benedict Evans、前微软高管 Steven Sinofsky 聊 Benedict 最新的「AI Questions」演讲。Benedict 认为今年有两个变化：agentic coding 让 AI 真正好用了，以及超大规模云厂商的资本开支超过了自身现金流，AI 因此变成华尔街的话题。他指出 AI 的使用「广而浅」：很多人试过，但每天用的是少数；他认为基础模型可能像电信网络一样成为赚钱不多的大宗基础设施，价值会流向在其上构建应用的公司。两人都认为，给每家公司装上聊天机器人不等于改变工作方式，就像 1997 年给所有人装浏览器不会让 Walmart 变成互联网公司。他们说现在缺的是懂行业的 AI 应用：聊天界面最自然，却最不高效，因为它把「提问」和「委派」这两件很难的事交给了用户；图形界面的价值不只是列出命令，还承载了「在这里应该做什么」的行业经验。Benedict 最后用 Spotify 举例：真正的机会在于提出以前没人问过的新问题，而不是把旧工作做快一点。",
+          "why": "直接讨论聊天界面的局限、GUI 承载的行业经验，以及领域专用 AI 应用的机会，对 AI 产品的交互设计和 Happycapy 的产品定位都很有启发。",
+          "difficulty": "中等偏难。三人对话节奏正常，但观点密度高、类比多，涉及 CapEx、commodity infrastructure、change management、layer of abstraction 等商业和产品词汇；以聊天为主，看不看画面影响不大。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "YpNnUfXKhHI",
+          "url": "https://www.youtube.com/watch?v=YpNnUfXKhHI",
+          "title": "Factory CRO: How to Close $10M+ Deals in Months & Why AI Sales Salaries Are Insane",
+          "channel": "20VC",
+          "duration": "约 66 分钟",
+          "published": "2026-12-12",
+          "slot": "night",
+          "summary": "Harry Stebbings 对话 Factory 的首席营收官 Marcello Gallo，聊 coding agent 公司怎样做企业销售。开头谈到 Factory 的董事会顾问转投竞争对手 Cognition 引发的风波，以及 AI 公司高薪挖销售人才的现象；Marcello 认为给销售高额保底会削弱优秀销售靠业绩排名的动力，并说 Factory 明年会把提成的一部分和客户实际消耗 token 挂钩，因为客户用掉买的量才会感受到价值。他认为这个市场并不黏，产品市场匹配是一种「永远持续的心态」，签下大单后每天都要重新赢得客户。他还强调一单需要多个 champion，年轻销售最大的错误是没做足准备、不敢追问第二个问题。企业销售每人只负责 1 到 5 个大客户；他认为销售要更懂产品，因为销售在最前线，能把客户需求的规律带回给产品和工程团队。",
+          "why": "从 coding agent 公司的销售负责人角度讲企业客户怎样采购、为什么容易流失、消耗量为什么重要，适合了解 AI 产品的商业化和客户成功。",
+          "difficulty": "中等。两人对话轻松，常开玩笑，Marcello 口音清楚但语速不快；champion、comp plan、quota、land、POC、CRO 等销售词汇较多，还有一些粗口，纯听能抓住主要观点。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "earn their keep",
+          "zh": "证明自己值得、配得上所获的信任或位置。Factory 用它形容 agent 要交付更多、质量更高的工作，才能逐步获得更多自主权。"
+        },
+        {
+          "en": "go back to the drawing board",
+          "zh": "推倒重来、从头重新设计。Factory 在 Missions 收到反馈后回到原点，重新思考产品形态。"
+        },
+        {
+          "en": "broad but shallow",
+          "zh": "覆盖面广但用得浅。a16z 这期用来形容很多人试过 AI，但真正每天深入使用的人很少。"
+        },
+        {
+          "en": "the blank screen problem",
+          "zh": "空白屏幕问题，指用户面对一个空的输入框时不知道能让 AI 做什么。Benedict 认为主动型 agent 有机会解决这个问题。"
+        },
+        {
+          "en": "the second question is where the gold comes",
+          "zh": "第二个追问才是挖到金子的地方。Factory 的 CRO 提醒销售不要因为害怕听到不想听的答案，就不敢继续追问。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-12",
       "items": [
