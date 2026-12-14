@@ -1,8 +1,78 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "id": "UexsaUJzmjg",
+          "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+          "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+          "channel": "AI Engineer",
+          "duration": "约 22 分钟",
+          "published": "2026-12-12",
+          "slot": "day",
+          "summary": "Composio 联合创始人兼 CTO Karan Vaidya 讲他们怎样用 agent swarm 分担公司的安全和稳定性工作。他认为 coding agent 之所以接近自主，是因为有单一代码库、测试、git 历史和代码审查这些可验证、可回滚的机制；而公司层面的工作分散在 100 多个应用里，几乎无法验证，也没有撤销键。Composio 的 swarm 遵循同一个循环：由定时任务或部署等事件触发，按日志、审计记录等「界面」分工，每个界面一个 agent，发现可疑情况再交给对应的人。安全 swarm 每 3 小时扫描 CVE 和厂商公告，每 30 分钟巡检各系统日志，紧急问题立即呼叫人，不紧急的放进队列第二天早上再看；SRE swarm 在部署后监控错误模式，曾在部署 14 分钟后在 Slack 里建议回滚。他强调要给 agent 限定范围的权限，不能给生产系统写权限，并用防火墙拦截 prompt injection，因为 swarm 会读取大量不可信文本。",
+          "why": "展示了一家 agent 基础设施公司怎样在真实运营里划定 agent 的分工、权限和人工介入点，对设计多 agent 产品和 agent 的信任、权限体验很有参考。",
+          "difficulty": "中等。Karan 是印度口音，语速偏快，句子里常有重复和自我修正；swarm、trigger、blast radius、scoped access、prompt injection、SRE 等安全和工程词汇较多，配合幻灯片更容易跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "dhlpFrzDyoU",
+          "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+          "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+          "channel": "AI Engineer",
+          "duration": "约 19 分钟",
+          "published": "2026-12-11",
+          "slot": "day",
+          "summary": "Kiro 产品经理 Doug Clauson 讲 Kiro Crew 团队怎样从单人单会话，走到一个开发者同时运行 50 多个 agent 会话。他说团队早期把 AI 硬接到原有流程上，只提升了 10% 到 20%；而在 Amazon Stores 的一项研究里，改变工作方式的团队生产力中位数提升到 4.5 倍。他们经历了五个阶段：单会话、并行会话、记忆与定时任务、类似流水线的 pipeline，以及让一个 orchestrator 负责启动任务、发现问题、解除阻塞的 Ultra Mode；他还指出，只要人自己是反馈回路，人就会成为瓶颈。经验上，他们把质量当作测试问题，约 20% 的时间花在测试上；review 被拆成阻塞和非阻塞问题，由代码、设计、第一性原理、UX 等六个 reviewer 各投一票，人不再逐行看代码，而是检查 review record。他还提醒要教 agent 做减法防止过度设计，并对 roadmap 说「是」变得太便宜，容易让产品失去形状。",
+          "why": "讲清楚了 agent 并行工作时瓶颈怎样从生成代码转移到人的注意力、review 和产品取舍，其中设计评审和 UX 评审由 agent 参与的做法，对 AI 开发工具和产品设计都有启发。",
+          "difficulty": "中等。Doug 语速适中，表达清楚，是大会演讲口吻；session、orchestrator、pipeline、review gate、PR 等工程词较多，配合图表更容易理解。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "asPA1ke_c8c",
+          "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+          "channel": "Lenny's Podcast",
+          "duration": "约 77 分钟",
+          "published": "2026-12-13",
+          "slot": "night",
+          "summary": "《User Story Mapping》作者 Jeff Patton 和 Lenny 聊 AI 没有改变的产品基本功。他认为产品成功的前提仍是解决用户的问题，要区分 output、outcome 和 impact；好的产品团队做两件事：真正花时间了解用户，并在发布后确认改动是否有帮助。他说很多 vibe coding 做出的是「dancing bearware」，人们兴奋只是因为 AI 居然能做到，而「AI allows us to do dumb things faster」；他还提醒不要只靠 AI 综合用户数据来判断想法好坏，判断力仍要来自亲眼看到用户的挣扎。",
+          "why": "从产品老兵的角度提醒 AI 加速了产出却不保证解决了问题，对 AI 产品的用户研究和发布后验证很有提醒意义。",
+          "difficulty": "中等偏易。对谈节奏平稳，Jeff 讲话慢、爱打比方，偶尔跑题讲敏捷历史；output/outcome、feature factory、persona 等产品词汇为主，技术术语少，纯听容易跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "AI allows us to do dumb things faster",
+          "zh": "AI 让我们能更快地做蠢事。Jeff 提醒，AI 能很快做出东西，却不保证它解决了谁的问题。"
+        },
+        {
+          "en": "dancing bearware",
+          "zh": "「跳舞的熊」式软件：人们惊叹它居然能跑起来，而不是因为它真的好用。Jeff 用它形容很多让人兴奋却没验证过价值的 vibe coding 产物。"
+        },
+        {
+          "en": "be more like a doctor and less like a waiter",
+          "zh": "多像医生、少像服务员。服务员照顾客点的上菜，医生要先诊断问题；Jeff 用来提醒产品经理对结果负责，而不是只按需求交付。"
+        },
+        {
+          "en": "if you make yourself the feedback loop, you are now the bottleneck",
+          "zh": "如果你自己成了反馈回路，你就成了瓶颈。Kiro 团队发现 agent 早已比人快，人盯着每个会话反而拖慢整体。"
+        },
+        {
+          "en": "lose your product shape",
+          "zh": "失去产品的形状，指什么需求都答应，产品变得臃肿、失去重点。Doug 说 AI 让说「是」变得太便宜，更容易出现这个问题。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-13",
       "items": [
