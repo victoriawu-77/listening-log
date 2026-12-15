@@ -817,9 +817,75 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "id": "jff02Et8VvA",
+          "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+          "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+          "channel": "AI Engineer",
+          "duration": "约 32 分钟",
+          "published": "2026-12-14",
+          "slot": "day",
+          "summary": "Tessl 的 Patrick Debois 讲当团队里每个人都在跑 coding agent 时，一条 main 分支和一块共享看板会变成协调问题。他借用 John Cutler 的区分：单人带着 agent 干活的 solo factory、大家共享 skills 和上下文的 shared factory，以及销售、市场、工程都往同一条流水线提需求的 multiplayer factory。他列出的新麻烦包括更多 merge conflict、不同人的 agent 因需求不同而互相「抢地盘」、CI 变慢变贵，以及「agent 干了这件事」这类新工单和工厂自身的维护工单。他梳理了业界的应对：按目录、文件甚至函数划分 agent 的所有权，冻结 agent 看到的上下文，让 agent 重新协商任务范围，检查多个改动合并后各方意图是否仍然成立，并用 speculative merge queue 提前测试 PR 的组合。后半段讲人和 agent 在 Slack 里一起澄清需求、agent 提问时最好给出选项、用决策记录留下谁做了什么；他还主张按风险分层，低风险改动可以自动上线或灰度，高风险仍需要人，完全无人值守的「dark factory」对业务可能很危险。",
+          "why": "把「一个人带一群 agent」扩展到整个团队和跨部门协作，其中 agent 提问给选项、按风险决定是否需要人介入等思路，对设计多人、多 agent 协作的产品和 agent 的交互体验很有参考。",
+          "difficulty": "中等偏难。Patrick 带比利时口音，语速中等，句子里常有重复和口头停顿；merge conflict、rebase、merge train、canary release、harness、DDD 等 DevOps 词较多，配合幻灯片更容易跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "G5HSZdJKzCQ",
+          "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+          "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+          "channel": "AI Engineer",
+          "duration": "约 46 分钟",
+          "published": "2026-12-14",
+          "slot": "day",
+          "summary": "Cognition 工程师 Charlie Meyer 演示他怎样在 Slack 里开一个公司内公开的「Charlie Devin」频道，把 Devin 当作自己的延伸。每天早上 10 点的自动化会列出待办和阻塞；这个顶层 agent 有持久记忆，能追溯频道从 6 月起的全部历史，还会在一天结束时整理、合并记忆。他把 bug 报告、提问、功能请求分别对应到期望的结果，让 agent 修完后直接回复发起人或标记解决，这样他就不再是中间传话的「meat proxy」，可以把时间留给「该不该做」这类产品判断。他还演示了让 Devin 排查新披露的漏洞、非技术同事通过他的 agent 报 bug，以及在 Slack 线程里开 live preview 和同事一起改前端。后半段 Giovanni D'Antonio 介绍 Cognition 更快、更便宜的模型，讲了在开源基座上做 mid-training 再用专有数据 post-training 的思路，以及安全能力和评测的难点。",
+          "why": "展示了 agent 作为团队成员常驻 Slack、带共享记忆并替人把事情闭环的具体交互，包括非技术同事怎样通过别人的 agent 参与开发，对设计协作型 agent 和 Happycapy 这类多人与 agent 共处的产品很有启发。",
+          "difficulty": "中等。Charlie 语速偏快，口语随意，口头禅和重复较多；Slack、PR、webhook、memory、sub-agent 等词不难。Giovanni 部分更偏模型训练，mid-training、post-training、benchmark 等术语稍多。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "k2rpVcZkgHU",
+          "url": "https://www.youtube.com/watch?v=k2rpVcZkgHU",
+          "title": "VIBE CHECK: ASTRA 6.3",
+          "channel": "Every",
+          "duration": "约 68 分钟",
+          "published": "2026-12-14",
+          "slot": "night",
+          "summary": "Every 的 frontier team 直播测评 GPT-6.3 Astra，成员包括负责设计的 Tyler 等人。总体结论是它比口碑不佳的 6.2 好很多，编码能力强，但还没有好到让多数人从 Claude 或 Gemini 换回来。Katie 认为它是一个适合协作的模型，文风更口语、更松弛，但价格让她犹豫是否把它当 daily driver。设计方面，有成员批评它有 cookie-cutter 感：单个结果看起来不错，放在一起风格却很像，探索不同设计方向不如 Opus 等模型；设计师补充说，如果你清楚自己想要什么并能描述出来，它做 UI 设计仍然好用。新的 persistent mode 需要明确告诉它要工作多久，团队还展示了它原生理解音频和视频，以及一次 24 小时片头动画探索产出约 1,700 个视频，说明长时间运行可能激发它隐藏的创意。",
+          "why": "有设计师参与的新模型实测，直接讨论 AI 生成设计是否千篇一律、模型是适合协作还是适合委派，以及长时间自主探索能否带来更多创意，对设计工具和 AI 产品的体验判断很有用。",
+          "difficulty": "中等。多人闲聊，语速中等偏快，美式口语、玩笑和互相插话较多；vibe check、daily driver、persistent mode、landing page 等词为主，设计演示段落看着屏幕更容易懂。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "agent turf wars",
+          "zh": "agent 之间的「地盘之争」。Patrick 用来形容不同人的 agent 接到互相冲突的需求时，彼此试图按自己的方向改代码。"
+        },
+        {
+          "en": "meat proxy",
+          "zh": "「肉身代理」，指人只负责在各方之间传话、转达状态。Charlie 说让 agent 直接闭环之后，他就不再是 meat proxy。"
+        },
+        {
+          "en": "cookie-cutter",
+          "zh": "像饼干模具压出来的一样，千篇一律。Every 团队用它形容 Astra 生成的设计和代码风格趋同。"
+        },
+        {
+          "en": "models that you collaborate with and models you delegate to",
+          "zh": "和你协作的模型，与你把活交给它的模型。Katie 用这个区分说明 Astra 更像前者，需要你多花时间一起打磨。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-14",
       "items": [
