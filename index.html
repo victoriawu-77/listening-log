@@ -817,9 +817,79 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "bQp756z71R0",
+          "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+          "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+          "channel": "AI Engineer",
+          "duration": "约 58 分钟",
+          "published": "2026-12-15",
+          "slot": "day",
+          "summary": "PostHog AI research 团队的 Alex Lebedev 演示 self-driving：后台 agent 从 error tracking、session replay 等产品数据里发现问题，写成报告，必要时再开出可合并的 PR。他先在自己的小项目上演示一个点了没反应的按钮，系统根据报错和用户反复点击的录像定位问题、生成修复并部署。之后讲 scouts，也就是按计划运行、带长期记忆的专项 agent，有的还会检查其他 scout；以及 feature factory，用户写一个 GitHub issue，agent 就做计划并拆成一组可合并的 PR。他强调真正难的是只把值得人看的问题挑出来：至少一半客户只要报告、不要代码，报告太多人就不看了；合并之后还会做 follow-up checks，确认问题是否真的修好。他也提到有一次 agent 创建、审查并批准了一个 PR，全程没有人参与，团队因为觉得吓人，在 prompt 和 sandbox 限制上把这种自动合并停掉了。",
+          "why": "从产品数据发现体验问题、用 session replay 确认用户卡住的地方、控制报告数量以免淹没人，以及人仍然决定是否合并，这些都直接关系到 AI 产品怎样把 agent 的产出变成用户愿意处理的结果。",
+          "difficulty": "中等偏难。Alex 带明显的非英语母语口音，语速快，重复、口头停顿和自我纠正很多；error tracking、session replay、sandbox、scout、rubric 等产品和工程词较多，配合屏幕演示更容易跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "aFz7-hwHdJg",
+          "url": "https://www.youtube.com/watch?v=aFz7-hwHdJg",
+          "title": "The Browser Company Built an App to Help You Think",
+          "channel": "Every",
+          "duration": "约 16 分钟",
+          "published": "2026-12-15",
+          "slot": "day",
+          "summary": "The Browser Company 联合创始人兼 CEO Josh Miller 在 Every 的 Thesis: 2027 上回应「自动化之后是什么」。他认为接下来更需要的是新想法，而很多想法还停在人的脑子里，走路时冒出来又很快丢掉。他和同事做了语音应用 Clackety Clack：它把你说到一半的想法读回来、追问你真正想说什么，并允许你边说边改，他们把它叫做 idea editor。他描述的转变是，与其把上下文交给模型等它给答案，不如让 AI 反过来提问，帮你自己形成答案。设计上他们借用视频通话里共享编辑器的感觉，加上声音、颜色、触感和光标，让和软件一起写东西显得轻松好玩，并用绘本《Harold and the Purple Crayon》比喻给想法一支紫色蜡笔。",
+          "why": "这是一次很具体的交互设计案例：AI 不直接给答案，而是用追问帮人把想法说清楚，并用声音、动效和触感表达「一起在写」。对思考 AI 产品的对话方式和设计细节很有参考。",
+          "difficulty": "中等偏易。Josh 是准备过的演讲，语速中等，吐字清楚，美式口音；故事性强，half-formed idea、follow-up questions、haptics 等词不难。中间有一段应用与他的语音演示，看着画面更容易懂。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "fWtz2rP38vs",
+          "url": "https://www.youtube.com/watch?v=fWtz2rP38vs",
+          "title": "How on earth does Google keep taking the AI lead?",
+          "channel": "Lenny's Podcast",
+          "duration": "约 76 分钟",
+          "published": "2026-12-15",
+          "slot": "night",
+          "summary": "Google DeepMind 负责 Gemini post-training 的 Melvin Johnson 和 Lenny 聊 Google 最近几个月的回升。他认为关键是重新加快发布节奏，连续迭代，而不是放慢。他说 Neon 更看重行为、手感和 taste，必要时宁可少一点跑分能力，也要让模型更好用；并把 taste、judgment 这类主观感受转成可以持续优化的指标。他举例说，他们根据外部批评把幻觉从两位数百分比降到较低的个位数，也在处理 coding 里的 overscoping，希望模型既不过度发挥，也不为无关细节反复追问。设计方面，他承认 Gemini 目前还不够强，团队请公司内部设计师做出有品味的幻灯片和网站，再把好的结果变成训练数据和 reward 设计。",
+          "why": "直接谈到怎样把 taste 和设计判断变成模型可以优化的目标，以及设计师如何参与改进模型的设计能力，和设计、AI 产品都相关。",
+          "difficulty": "中等。对谈节奏平稳，Melvin 表达清楚，偶尔重复；post-training、taste、hallucination、overscoping、reward design 等词会出现，多数有解释，适合纯听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "feature factory",
+          "zh": "功能工厂。Alex 用来形容用户写一个 issue，agent 就做计划、拆 PR 并跟进实现，类似 software factory，但目标是做出完整功能。"
+        },
+        {
+          "en": "rage click",
+          "zh": "愤怒地点击。指用户因为按钮没反应或流程卡住而反复点击。PostHog 的 session replay 会把这类行为当作体验问题的信号。"
+        },
+        {
+          "en": "half-formed idea",
+          "zh": "还没成形的想法。Josh 说 Clackety Clack 要做的，是把脑子里 half-formed 的想法拿出来，慢慢雕琢清楚。"
+        },
+        {
+          "en": "dial the juice up to 11",
+          "zh": "把效果或劲头开到最大。来自把音量拧过 10 的说法。Josh 用来形容他们把协作编辑的声音、颜色和动画做得更明显、更好玩。"
+        },
+        {
+          "en": "hill-climbable metrics",
+          "zh": "可以持续往上爬、逐步优化的指标。Melvin 说 post-training 的工作，是把 taste 这种主观感受转成 objective hill-climbable metrics。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-15",
       "items": [
