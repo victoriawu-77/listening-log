@@ -817,9 +817,93 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "2SXW5PuvoiU",
+          "url": "https://www.youtube.com/watch?v=2SXW5PuvoiU",
+          "title": "Alex Cornell - The Prototype That Became Muse",
+          "channel": "Dive Club",
+          "duration": "约 60 分钟",
+          "published": "2026-12-16",
+          "slot": "day",
+          "summary": "Meta AI agent 应用 Muse 的设计师 Alex Cornell 和主持人 Ridd 在 Figma 画布上，从他最初的原型一路讲到现在的产品。起点是他觉得 OpenClaw 这类 agent 需要一个手机 app，而且他总想知道 agent 正在做什么，于是自己用 Cursor 和 Xcode 做原型，最后拿去给董事会演示。他细讲了很多设计取舍：把 agent 当成一个有形象的角色（吉祥物在第一个原型里就有）、用一个主对话线程代替每次新建 thread、保留当时有争议的 tab bar，以及早期把所有内容都放进带描边的容器、后来改成更轻、更接近白色背景的界面。在生成式 UI 的尝试中，让模型单独设计每张 feed 卡片显得杂乱，让它设计整个 feed 更统一，最后演变成用户用自然语言搭建自己的 spaces，并可以拖动或直接开口调整 tab bar。他还谈到 onboarding 选择以对话为主，以及用「像对待一个人一样」作为理解后台运行 agent 的参照；他自己现在完全在 Xcode 里做原型，也把设计师的工作比作搭好花园的架子，让用户自己去种。",
+          "why": "这是一次非常细的 agent 产品设计复盘，涉及 agent 状态展示、生成式 UI 与原生渲染的取舍、可塑软件的入口，以及设计师怎样用 AI 做原生原型，和设计、AI 产品都直接相关。",
+          "difficulty": "中等。Alex 语速中等，口语化，常有停顿、重复和自我纠正，美式口音；container、stroke、elevation、tab bar、generative UI、onboarding 等设计词较多，全程对照 Figma 画布讲解，看着画面更容易跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "cg-hhrSNXtg",
+          "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+          "title": "How DoorDash Is Building For The Agentic Era",
+          "channel": "Y Combinator",
+          "duration": "约 29 分钟",
+          "published": "2026-12-15",
+          "slot": "day",
+          "summary": "DoorDash 联合创始人 Andy Fang 在 Startup School Taipei 和 Garry 对谈。他回顾最初的版本：一个 45 分钟做出来的静态网站，配几份 PDF 菜单和一个转接到创始人手机的号码，后台派单就是创始人自己送餐，因为当时最重要的假设是以前不送餐的餐厅有没有人愿意点。面对 Uber 进入外卖，DoorDash 坚持做郊区市场、重视餐厅选择，而不是只拼配送速度。谈到 AI，他说公司内部少数「AI trendsetters」能让一个人两周完成过去一个团队一个季度的迁移，也开始出现自动合并的 PR；他认为 AI 创业公司几乎每个季度都要重新找到 product market fit，精益创业那种逐步迭代 MVP 的节奏已经太慢，应该用更小的团队、给更高的 token 预算，但要避免为了刷 token 排行榜而空跑。关于 agent 点餐，他说 Muse 这类中心化 agent 带来的量还不大，而 DoorDash 自己产品里的点餐 agent 已经带来更高的客单价和更多样的餐厅选择，他认为原因是用户已经在这个产品里有支付和地址信息、本来就信任它。",
+          "why": "既讲创业早期怎样验证最关键的假设，也讲大公司怎样衡量 AI 的实际回报，以及用户为什么更愿意在已有信任的产品里使用 agent，对 AI 产品和 agent 入口的判断有参考。",
+          "difficulty": "中等偏易。舞台对谈，语速中等，Andy 表达清楚，带一点口头停顿；product market fit、MVP、token budget、ROI、MCP、CLI 等创业和 AI 词会出现，整体不难。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "NcPZTut0xPo",
+          "url": "https://www.youtube.com/watch?v=NcPZTut0xPo",
+          "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+          "channel": "Every",
+          "duration": "约 49 分钟",
+          "published": "2026-12-16",
+          "slot": "night",
+          "summary": "Every 的 Dan Shipper 对话 TypeSafe AI 联合创始人兼 CEO、曾参与 RLHF 研究的 Diogo Almeida，聊他们的决策模型 Jev。片头介绍把它比作一个「聪明的 if 语句」：输入一个选择问题，返回的不是一段文字，而是各个选项的概率。Diogo 认为 RLHF 的目标是让人满意，所以模型擅长说得像样，却不擅长可靠地做决定；他解释，为了生成连贯的长文本，模型会倾向于固定走最稳妥的路径，这也带来了常见的「AI 腔」。他把自己的方向叫做 machine-native intelligence，或者「机器内部的智能」，目标是能在后台长期自动运行的可靠小任务，而不是给人看的演示。他也承认 LLM 在有人参与的场景里很好用，认为决策模型和 LLM 是两种不同形状的智能，可以和代码配合使用。他担心 AI 行业过度承诺、投入错配会带来 AI winter，但认为已经出现的真实生产用例让他对 AI 创造经济价值更乐观；Dan 则多次提出不同看法，认为 LLM 已经在做不少有价值的工作。",
+          "why": "从 RLHF 研究者的角度讨论「会说话」和「会判断」之间的差别，以及 agent 要在后台可靠运行还缺什么，适合了解 AI 产品可靠性问题背后的思路。",
+          "difficulty": "中等偏难。纯对话，Diogo 语速偏快，思路跳跃，常说 double click、north star 这类口语；RLHF、calibration、mode dropping、decision model 等机器学习概念较多，有些地方他会解释，适合有一定 AI 背景时听。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "cvQpGNXe4kw",
+          "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+          "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+          "channel": "All-In",
+          "duration": "约 67 分钟",
+          "published": "2026-12-16",
+          "slot": "night",
+          "summary": "Amazon CEO Andy Jassy 接受 All-In 的 Friedberg 采访。他说 AWS 生成式 AI 收入的起步速度远快于早年的 AWS，并认为未来 10 到 20 年 AWS 有机会做到每年超过一万亿美元收入；目前的采用呈「杠铃形」，一端是 AI 实验室和少数爆款应用，另一端是用 AI 降本增效的企业，中间大量现有企业应用还没有真正用 AI 重写。他举例说，过去大约 40 人做一年的 Bedrock 底层引擎重建，现在五六位 AI 前沿工程师约 65 天完成，因此他认为工程团队会更小、更跨职能，但仍然需要人来判断客户在乎什么、设计体验。他还谈到企业不想被单一模型锁定、AWS 自研模型、数据中心的电力和社区反对、网络安全风险，以及他认为限制开源权重模型会是重大错误；后段也聊到纽约市的配送相关法案，以及 Amazon 怎样选择和放弃新业务。",
+          "why": "从大型云平台的角度讲 AI 采用处在什么阶段、小团队怎样借助 AI 重做基础设施，以及企业为什么希望在多个模型之间切换，适合睡前了解行业背景。",
+          "difficulty": "中等。访谈节奏平稳，Jassy 表达清楚、语速中等，美式口音；capex、backlog、inference、open weights、post-quantum 等商业和技术词会出现，夹有广告片段，适合纯听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "holy grail",
+          "zh": "圣杯，指梦寐以求的终极目标。Alex 说设计的 holy grail 之一，是用户只要说出想要什么，事情就会发生。"
+        },
+        {
+          "en": "grounding metaphor",
+          "zh": "帮助理解的参照或比喻。Alex 认为全新的交互如果完全没有熟悉的参照，用户容易迷失；Muse 用「像一个人」作为理解 agent 的参照。"
+        },
+        {
+          "en": "find product market fit every quarter",
+          "zh": "每个季度都要重新找到产品市场匹配。Andy 用来形容 AI 变化太快，创业公司不能停在第一个版本。"
+        },
+        {
+          "en": "smart if statement",
+          "zh": "聪明的 if 语句。Every 片头这样介绍 Jev：输入一个选择问题，它返回各个选项的概率，而不是一段文字。"
+        },
+        {
+          "en": "no one tool to rule the world",
+          "zh": "没有哪一个工具能统治一切。Jassy 借《指环王》的说法，说明企业希望能在多个 AI 模型之间选择和切换。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-16",
       "items": [
