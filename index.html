@@ -817,9 +817,93 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "H7RaHot-U7s",
+          "url": "https://www.youtube.com/watch?v=H7RaHot-U7s",
+          "title": "Running agents across Uber",
+          "channel": "Claude",
+          "duration": "约 12 分钟",
+          "published": "2026-12-18",
+          "slot": "day",
+          "summary": "Anthropic 的 Boris Cherny 对谈 Uber CTO Praveen Neppalli Naga，拆解 Uber 如何在每周产出 6.5 万个代码 diff、90% 由 AI 审查的规模下，把 agent 推广到工程之外的财务、PM、设计与运营团队。Praveen 强调不能简单“给每个人硬塞 AI”，而是把 AI-first 工程师与业务专家配对重构流程——例如城市间每周资金分配从 15 小时压缩到 30 分钟；同时搭建统一的上下文图谱（context graph，把最核心的 GPS 定位等数据串联起来），大幅减少 agent 找数据的 token 消耗。面对早期 token 预算在 4 月就被烧穿的问题，他没有设死板上限（spend caps），而是改为消费分层（spend tiers）观察高用量团队，再通过模型路由、缓存和上下文窗口优化把成本拉回可控区间，并用跨部门“作战室 + 两天决策机制”打通大公司审批瓶颈。",
+          "why": "短短 12 分钟浓缩了大型组织落地多部门 agent 的真实痛点——上下文图谱、token 分层治理与人机协作流程重构，对 Happycapy 思考企业级与跨职能 agent 体验很有启发。",
+          "difficulty": "中等偏易。Boris 语速自然清晰，Praveen 带轻微印度口音但表达直接、逻辑连贯，核心词汇以 context graph、model routing、spend tiers、tiger team 等常见工程管理词为主，时长只有 12 分钟，非常适合白天快速看完。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "5jxA7FRxFso",
+          "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+          "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+          "channel": "AI Engineer",
+          "duration": "约 37 分钟",
+          "published": "2026-12-16",
+          "slot": "day",
+          "summary": "AWS Kiro 团队的 Arundeep Nagaraj 和 Dan Kiuna 现场实操演示，核心观点非常鲜明：聊天框（chat）并不总是 agent 工作的最佳界面。他们带领观众把传统 GitHub issue 待办队列改造成一个可视化看板形式的“Backlog Factory”应用——当新 issue 进入时，多个子 agent 并行完成分诊（区分 bug、需求或需人工确认项）、自动复现问题并输出真实 CLI 命令日志，再由 fixer 与 reviewer 两个子 agent 闭环修改和评审，直到跑绿进入“待合并”列表，最后把 diff 视图交给人类做合并决策。结尾还展示了如何把这套定制 UI 和多 agent 工作流打包成可安装、可扩展的应用分享给团队成员。",
+          "why": "直接切中“超越聊天框的 agent 界面设计”这一核心命题，展示并行子 agent 看板、可验证日志与人类审批节点的交互组织方式，对 Happycapy 的产品与 UI 设计参考度极高。",
+          "difficulty": "中等。两位演讲者语速平稳、口齿清楚（Arundeep 带轻微印度口音，Dan 为标准美式口音），属于边讲架构边操作屏幕的实操课，中段有少量引导现场下载安装的停顿，对照界面演示很容易理解。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "uBNdA_R--KA",
+          "url": "https://www.youtube.com/watch?v=uBNdA_R--KA",
+          "title": "Lutnick's Defiant Senate Testimony and What’s Next for Nvidia | Hard Fork",
+          "channel": "Hard Fork",
+          "duration": "约 63 分钟",
+          "published": "2026-12-18",
+          "slot": "night",
+          "summary": "Hard Fork 2026 年度收官期，前半段由代班主持 Max Read 连线《纽约时报》记者 Jonathan Swan，复盘美国商务部长 Howard Lutnick 在参议院银行委员会的强硬听证表现，以及围绕 Nvidia 与对华芯片出口调查的后续走向。后半段请来 Erin Griffith、Cory Weinberg 与 Jasmine Sun 组成年度圆桌，把 2026 年的重大科技事件逐一贴上白板打分排名，涵盖 SpaceX IPO、公众对 AI 的反弹情绪、OpenAI 关停 Sora 视频应用、Anthropic 与国防部（DoD）的拉锯战，以及一个颇有意思的观察：今年硅谷大批 AI 应用层创业公司之所以能跑通商业模式，很大程度上得益于中国开源权重模型把推理成本打了下来。",
+          "why": "一小时浓缩 2026 年底硅谷科技圈与华盛顿政策面的关键脉络，尤其对 AI 应用层成本结构与公众舆论风向的讨论，适合睡前轻松听完、对齐行业大背景。",
+          "difficulty": "中等。全员美式英语、播客语调轻松幽默，后半段四人圆桌穿插不少美式文化梗和笑声，语速偶尔加快，但话题连贯、生僻技术词很少，很适合睡前纯听练语感。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "6j05Rs-XxrA",
+          "url": "https://www.youtube.com/watch?v=6j05Rs-XxrA",
+          "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
+          "channel": "20VC with Harry Stebbings",
+          "duration": "约 63 分钟",
+          "published": "2026-12-14",
+          "slot": "night",
+          "summary": "欧洲顶级基金 Creandum 合伙人 Peter Specht 做客 20VC，深入拆解 AI 时代风险投资规则的剧变。他指出，传统的“T2D3”（连续翻三倍再翻两倍）增长基准在如今已经不足以打动一线基金；同时犀利吐槽当下流行的“分期交割轮（tranched rounds）”本质上像庞氏骗局，只是用阶段性里程碑把混合定价包装成好看的账面估值，他更推崇干脆直接的快速跟进轮（fast follow-on）。节目还聊到 Creandum 为何坚持把基金规模控制在 7.5 亿美元、宁要两极分化的 1 分和 5 分也不要礼貌的 3 分，以及如何靠 24–48 小时极限尽调与周末投委会抢下顶级创始人。",
+          "why": "一线 VC 合伙人直言不讳拆解当下 AI 创业融资的真实定价逻辑、估值博弈与增长门槛，对创业公司联合创始人理解资本市场心态非常实用。",
+          "difficulty": "中等。Harry Stebbings 语速偏快、带明显英式口音，Peter Specht 为清晰的德式英语、节奏沉稳；术语集中在 VC 融资领域（tranched round、cap table、follow-on、dry powder 等），熟悉创投语境后听起来很流畅。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "spend tiers vs. spend caps",
+          "zh": "消费分层 vs. 消费上限。Uber CTO 强调不给工程师设死板的 token 上限，而是按消费分层追踪高用量用户，借此发现并推广高价值用法（Claude）。"
+        },
+        {
+          "en": "tiger team / war room",
+          "zh": "攻坚突击小队 / 作战室。从多个部门抽调核心人员集中攻关单个跨组织产品，配合“两天决策机制”打破大公司流程僵化（Claude）。"
+        },
+        {
+          "en": "backlog triage",
+          "zh": "待办工单分诊。指把持续涌入的 issue 按 bug、功能需求或需人工确认项自动分类，决定哪些交给 agent 自动修、哪些留给人拍板（AI Engineer）。"
+        },
+        {
+          "en": "take the wind out of the sails",
+          "zh": "浇冷水 / 削弱势头。Hard Fork 圆桌中用来形容原本以为 xAI 的表现会削弱 SpaceX IPO 的市场热度，结果并未产生影响（Hard Fork）。"
+        },
+        {
+          "en": "tranched round",
+          "zh": "分期交割融资轮。把一轮融资拆成挂钩业绩里程碑的多笔打款与不同价位，常被用来撑高账面估值，被 Peter Specht 吐槽成“混合定价的庞氏包装”（20VC）。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-18",
       "items": [
