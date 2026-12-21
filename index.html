@@ -817,9 +817,93 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "d9EXwn1Eshs",
+          "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+          "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+          "channel": "AI Engineer",
+          "duration": "约 44 分钟",
+          "published": "2026-12-16",
+          "slot": "day",
+          "summary": "Sonar 的 Taylor Luttrell-Williams 用一场全程浏览器实操工作坊，演示 AI 代码验证 agent Gitar 如何接入 GitHub CI，并在一个票务应用（Boxoffice）的三份 PR 中完成从基础审查到自动修复的进阶流程。他指出代码即使通过了常规 review 和单元测试，仍可能违背真实业务意图（例如票据转让、隐藏费用、重复扫码等逻辑漏洞）；因此团队需要从“开箱即用”的默认审查升级到注入仓库级业务规则（business context & rules），再配合 CI 失败诊断、自动修复与跨仓库安全检查来把关。",
+          "why": "直观展示了 AI agent 从“只给评论”走向“带业务上下文的自动验证、诊断并修复”的交互闭环，对 Happycapy 设计任务验收、规则注入与自动容错体验很有参考价值。",
+          "difficulty": "中等偏易。标准美式英语，讲者作为开发者布道师语速平稳、吐字清晰，全程配合屏幕实操和分阶段演示，工程词汇集中在 GitHub PR、CI/CD 与代码验证流程，很好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "12oXGI1DWaE",
+          "url": "https://www.youtube.com/watch?v=12oXGI1DWaE",
+          "title": "When You Should Actually Fine-tune Your Own Model",
+          "channel": "Every",
+          "duration": "约 18 分钟",
+          "published": "2026-12-17",
+          "slot": "day",
+          "summary": "Every 的 Naveen Naidu 在 Thesis: 2027 现场用 18 分钟拆解了一个所有 AI 产品团队都会遇到的决策：什么时候该停用现成大模型 API，转而微调自己的定制模型？他以自家产品 Monologue 为例，完整复盘了从现成 API 起步、收集真实用户反馈、构建“黄金评测集（golden dataset）”与自动裁判（judge）、生成合成训练数据，到最终小流量渐进式发布（gradual rollout）和快速回滚（fast rollback）的实操方法，并在 Q&A 中聊到了基座模型选择、成本与本地模型权衡。",
+          "why": "18 分钟干货极高，直接给出 AI 初创团队从通用 API 过渡到定制模型与评测体系的落地路线图，很适合 Happycapy 用来对照自家产品的数据飞轮和上线验证节奏。",
+          "difficulty": "偏易。短场主题演讲配清晰幻灯片，结构紧凑、逻辑清楚，美式/轻印度口音易懂，核心术语为常见 AI 产品工程词汇（API、golden dataset、synthetic data、rollout/rollback）。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "SX1e13JPYvA",
+          "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+          "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "channel": "Latent Space",
+          "duration": "约 80 分钟",
+          "published": "2026-12-17",
+          "slot": "night",
+          "summary": "Latent Space 对谈 LangChain 联合创始人 Harrison Chase 与 Julia Schottenstein，围绕“一家公司到底需要多少个 agent”深入拆解了他们内部落地 agent 的真实经验。他们分享了编程 agent Open SWE 如何演进为内部通用型 agent Robin、团队在“人机在场用一个通用 agent vs. 离线委派多个专家 agent”之间的权衡，以及哪些用户纠错该写进长期记忆（memory）、哪些该沉淀为技能（skill）。两人还讨论了 agent 治理（如预算上限、避免主动型 agent 在 Slack 里变成最烦人的同事）、如何用 LangSmith Engine 发现反复未被满足的请求，以及写作类 agent 的真实评测往往发生在 trace 结束之后——“到底有没有人真正用了这份草稿”。",
+          "why": "几乎每一节都精准踩在 Happycapy 的核心设计命题上——通用 vs. 专家 agent、记忆 vs. 技能边界、主动式交互的分寸感与事后评测，非常值得睡前细听。",
+          "difficulty": "中等。四位嘉宾均为流利美式英语，对话自然、节奏适中但信息密度高，涉及不少 agent 工程术语（trace、evals、harness、agent governance 等），音频纯听体验很好。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "6wnC6cTiHW0",
+          "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
+          "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+          "channel": "All-In Podcast",
+          "duration": "约 85 分钟",
+          "published": "2026-12-12",
+          "slot": "night",
+          "summary": "All-In 第 300 期圆桌，四位主播从 Dario Amodei 当选《时代》年度人物切入，激辩当下开源模型 token 用量飙升与闭源模型之间的竞争格局，以及华盛顿围绕 AI 安全与开源限制的政策博弈。嘉宾们围绕“对开源施加监管是否会带来巨大负面影响”、Nvidia 围绕芯片追踪与端到端合规的新商业模式展开交锋，后半段则转向美联储加息预期、经济衰退风险以及 AI 债务传导等宏观议题。",
+          "why": "帮你从硅谷投资人与政策观察者的视角看清开源 vs. 闭源生态博弈和 AI 监管风向，很适合睡前当作行业宏观背景音来练多人英语听力。",
+          "difficulty": "中等偏难。四位主播均为美式英语，圆桌节奏偏快、观点交锋激烈且常有插话与美式商业/政治俚语；如果不关心宏观经济，可以重点听前 55 分钟的 AI 开源与监管段落。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "out of the box",
+          "zh": "开箱即用。Taylor 在 Gitar 工作坊里用来指不做任何项目定制配置、直接用默认能力跑通基础代码验证，随后再逐步叠加仓库级业务规则（AI Engineer）。"
+        },
+        {
+          "en": "off-the-shelf",
+          "zh": "现成的、买来就能直接用的。Naveen Naidu 建议 AI 团队先用现成的通用大模型 API 验证产品需求，等攒够反馈与评测集后再考虑微调自有模型（Every）。"
+        },
+        {
+          "en": "golden dataset",
+          "zh": "黄金评测集 / 标准基准数据集。指经过校准、用来衡量模型输出质量的核心样本集，常搭配自动裁判（judge）一起评估新模型是否达标（Every）。"
+        },
+        {
+          "en": "gradual rollout & fast rollback",
+          "zh": "渐进式灰度发布与快速回滚。新微调模型上线时不一次性全量切换，而是小流量逐步放量，一旦指标异常就立刻切回旧版本（Every）。"
+        },
+        {
+          "en": "agent governance",
+          "zh": "Agent 治理。指为自主运行的 agent 设定预算上限、权限边界与行为规范，避免它为达目标走极端或在协作工具里过度打扰团队（Latent Space）。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-20",
       "items": [
