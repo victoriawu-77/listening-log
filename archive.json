@@ -1,8 +1,92 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "7ID1BI4H1wM",
+          "url": "https://www.youtube.com/watch?v=7ID1BI4H1wM",
+          "title": "Opus 5.6 one shot a Devin clone",
+          "channel": "How I AI",
+          "duration": "约 42 分钟",
+          "published": "2026-12-21",
+          "slot": "day",
+          "summary": "Claire Vo 花了一周把刚发布的 Claude Opus 5.6 和 Sonnet 5.6 放到真实业务和周末项目里做实测，全程录屏演示了多个成品：在 Vercel Sandbox 上几乎一步到位做出的自建 Devin 克隆（Shopfloor，单次运行成本仅 0.14 美元）、本地多会话编排工具 Homeroom、3D 赛车小游戏，以及 ChatPRD 计费修复与 12 小时自主运行的夜间构建任务。她的核心结论是：Opus 5.6 极具野心但“能力很尖锐、波动大（spiky）”，甚至会在没确认前一口气改写 27 门课程，最适合当大任务的编排者/项目经理；而 Sonnet 5.6 以一半的价格接管了她日常大部分清晰、可复用的工作。她也提醒，现在真正的瓶颈已经从工程速度变成了“产品品味差距（taste gap）”和上下文整理（比如清理 CLAUDE.md 和设计系统）。",
+          "why": "直击 Happycapy 当下最关心的多模型分工、长时自主运行边界（如设好预算上限与确认节点）以及“工程速度远超产品品味”的实战反思，带大量真实界面演示。",
+          "difficulty": "中等偏易。美式英语，Claire 语速偏快但吐字利落、幽默直白，配合全程录屏和清晰章节结构，即使对 AI 编程与模型评测术语不太熟也能顺畅跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "YacP2xlzrlY",
+          "url": "https://www.youtube.com/watch?v=YacP2xlzrlY",
+          "title": "Mike Krieger x David Rosenthal: What's next for startups",
+          "channel": "Claude",
+          "duration": "约 24 分钟",
+          "published": "2026-12-21",
+          "slot": "day",
+          "summary": "Anthropic Labs 负责人、Instagram 联合创始人 Mike Krieger 与 Acquired 主播 David Rosenthal 在旧金山 Claude Founder House 对谈，聊 AI 时代创业公司该如何卡位。Mike 复盘了自己离开 Meta 后创业初期人太多反而拖慢方向对齐的教训，并分享了 Anthropic 内部常说的一句话：“今天的能力是它未来最差的样子（this is the worst it'll ever be）”。他建议创业者像 3D 打印的支撑结构一样，用额外的“脚手架（scaffolding）”和人工引导去提前做出 6 个月后模型才完全撑得起的产品，并在结尾提出一个很具启发性的判断：未来持久留存的是数据与关系，而前端界面会走向高度可塑、甚至“即用即弃的软件（disposable software）”。",
+          "why": "一位顶级产品设计师出身的创始人谈“品味与判断力”“提前半年的脚手架打法”和“可塑/一次性界面”，几乎每一段都能直接映射到 Happycapy 的产品架构与交互想象。",
+          "difficulty": "偏易。两位嘉宾都是标准清晰的美式英语，现场炉边对谈节奏从容、没有生僻技术行话，24 分钟一口气看完很轻松。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "Jb9useQG_TE",
+          "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+          "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "channel": "Latent Space",
+          "duration": "约 69 分钟",
+          "published": "2026-12-21",
+          "slot": "night",
+          "summary": "Latent Space 对谈 YC 合伙人 Jared Friedman，首次从内部拆解 Y Combinator 如何用 AI 编程重塑自身以及最新几期创业者的变化。他透露 YC 从 2007 年写下 Hacker News 到 2025 年累计不到 100 万行代码，如今在 AI 加持下代码库飙破 400 万行，合伙人重新拿起键盘写代码，还做了 Bookface 创业工具套件与 YC 合伙人 AI 分身。后半段他重点聊到 AI 原生批次的新常态：创始人可以在一期 YC 内多次快速转型、直冲 200 万美元 ARR，以及面向“智能体经济（agent economy）”的新基建（如专门给 AI agent 发邮箱的 Agent Mail，以及未来面向 agent 的广告与身份体系）。",
+          "why": "既能听到硅谷一线孵化器对 AI 原生团队节奏与商业模式变化的最新观察，也能启发 Happycapy 思考“面向 agent 自身”的工具生态与产品边界。",
+          "difficulty": "中等。标准美式英语对谈，语速适中、故事感强，偶尔穿插创业圈与基础设施术语（如 ARR、pivot、hard tech、agent economy），纯音频听完全无障碍。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "8KrSnQMZtqY",
+          "url": "https://www.youtube.com/watch?v=8KrSnQMZtqY",
+          "title": "Former Roblox CPO and YouTube VP on the Future of Consumer AI",
+          "channel": "a16z",
+          "duration": "约 47 分钟",
+          "published": "2026-12-21",
+          "slot": "night",
+          "summary": "a16z 合伙人 Josh Elman 对谈曾任 Roblox CPO、YouTube 产品副总裁并主导过 Google Assistant 的资深产品领袖 Manuel Bronstein，从历次平台变迁看消费级 AI 产品的机会。Manuel 认为当下做产品可以同时思考两条主线——把“创作（creation）”和“智能（intelligence）”嵌入产品体验，当创作成本大幅下降时，创作本身会变成一种娱乐与社交方式。两人还复盘了早期 Google Assistant 的教训与今天 AI agent 在上下文、信任和数据权限上的突破，并专门探讨了“产品泔水（product slop）”问题：当团队几乎能瞬间做出任何功能时，真正稀缺的反而是产品品味、市场直觉与对用户反馈的预判力。",
+          "why": "两位硅谷顶级消费级产品老兵对“创作即娱乐”“数据与信任边界”以及“如何避免 product slop”的复盘，对设计师背景的 AI 创业者极具共鸣。",
+          "difficulty": "中等偏易。Josh 为标准美式口音，Manuel 带轻微拉美口音但吐字清晰、语速平稳温和，偏产品思维与商业洞察，非常适合睡前放松听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "one-shot",
+          "zh": "一次提示就完整跑通、无需反复返工（如 one-shot a Devin clone）。"
+        },
+        {
+          "en": "disposable software / malleable interface",
+          "zh": "即用即弃的一次性软件 / 可塑界面——底层数据持久留存，前端界面按需临时生成、用完即弃。"
+        },
+        {
+          "en": "scaffolding & human hand-holding",
+          "zh": "工程脚手架与人工手把手引导——提前为未来更强模型做产品时，先用额外约束和人工监督把体验托起来。"
+        },
+        {
+          "en": "product slop",
+          "zh": "产品泔水（粗糙堆砌的平庸产品）——类比 AI slop，指写代码极其廉价后缺乏品味与洞察所批量造出的低质功能或应用。"
+        },
+        {
+          "en": "agent economy / economic actors",
+          "zh": "智能体经济 / 经济行为主体——指 AI agent 拥有独立身份与工具（如专属邮箱）并自主交互交易后催生的新商业生态。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-21",
       "items": [
