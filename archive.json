@@ -1,8 +1,92 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "id": "oh9Wr8w1WWA",
+          "url": "https://www.youtube.com/watch?v=oh9Wr8w1WWA",
+          "title": "Joel Califa - My favorite design portfolio of the year",
+          "channel": "Dive Club",
+          "duration": "约 56 分钟",
+          "published": "2026-12-22",
+          "slot": "day",
+          "summary": "Dive Club 邀请资深设计师 Joel Califa 录屏拆解他把个人作品集做成“SaaS 产品官网”的幕后全过程，这是主持人心中 2026 年最具创意的个人网站之一。Joel 展示了他如何把领导力经历与个人作品包装成带幽默彩蛋的产品体系（例如把博客称作“白皮书”），并公开了自己驱动数十个网页动效的 `agents.md` 规则文件与自研小工具。他把与 AI 协作设计比作“从一块黏土开始雕琢（block of clay）”与“从空白画布拼装（blank canvas）”的选择：AI 很擅长快速产出几十个方向启发灵感，但设计师真正的功力在于不断追问“为什么这里感觉不对”，跨过“差不多就行（good enough）”的门槛。",
+          "why": "极度契合设计师出身的 AI 创业者：不仅能直接看大量高品味交互与动效演示，他用 `agents.md` 沉淀审美规则、用 AI 辅助但不止步于“还行”的实战心法，对 Happycapy 的设计工作流非常有启发。",
+          "difficulty": "中等偏易。两位都是自然流畅的美式英语，对话轻松幽默、配全程网页与工具录屏，即使涉及少量前端和设计术语也很好理解。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "6XL5RtYNyTc",
+          "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
+          "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+          "channel": "a16z",
+          "duration": "约 53 分钟",
+          "published": "2026-12-22",
+          "slot": "day",
+          "summary": "a16z 合伙人 Anish Acharya 与 Alex Immerman 对谈 Google DeepMind 后训练副总裁 Melvin Johnson 及 API 负责人 Logan Kilpatrick，拆解 Google 如何大幅提速模型迭代与产品落地节奏。嘉宾们重点讨论了模型能力进步与产品体验之间的落差，以及让 AI agent 真正值得托付的关键——例如懂得何时打扰用户、提供像发短信一样无门槛的交互界面。在谈到多智能体协作（agent swarms）时，他们提出了一个很有意思的视角：与其把多 agent 当成传统团队管理，不如把它看作需要解决信息分配的“分布式经济系统”，此外还聊到 AI 商业化、科学发现与 Lyria 音乐创作体验。",
+          "why": "从头部模型实验室的一线视角直击“模型速度 vs. 产品体验”“通用 vs. 垂直个人 agent”以及“agent swarms 协作范式”，与 Happycapy 正在做的多智能体产品方向高度同频。",
+          "difficulty": "中等。四位嘉宾均为清晰的美式/偏美式技术圈口音，语速中快，涉及后训练（post-training）、RL、agent swarms 等常见 AI 产品与工程词汇，适合白天专注看。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "RW2ExRs1U3o",
+          "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+          "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "channel": "No Priors",
+          "duration": "约 39 分钟",
+          "published": "2026-12-22",
+          "slot": "night",
+          "summary": "No Priors 特别节目中，Sarah Guo 与 Gavin Baker 对谈回归一线领导岗位的英伟达创始人兼 CEO 黄仁勋，聊他如何通过实际行动重建信任，以及英伟达的下一阶段战略。黄仁勋重申 AI 不是单一技术变革，而是涵盖芯片、数据中心、能源、模型与制造“五层蛋糕”的完整工业革命，并透露英伟达正通过持有全供应链算力基础设施，打造全球规模最大的经常性收入（recurring revenue）业务之一。后半段他还深入分享了自己最引以为傲的“造机器的机器（the machine that builds the machine）”——即英伟达高度扁平、以信息和透明赋能员工的组织架构与接班人培养思路。",
+          "why": "39 分钟节奏紧凑却不紧绷，黄仁勋谈“用透明和知识赋能团队”的组织管理哲学，以及把公司本身当作一台精密机器来设计的思路，对创业公司联合创始人很有沉淀价值。",
+          "difficulty": "偏易。黄仁勋与两位主持人都吐字清晰、逻辑流畅、语速从容，偏宏观产业与组织管理表达，没有密集底层代码术语，非常适合睡前纯音频收听。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "ZEheHVY89Iw",
+          "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+          "title": "Are the big labs about to eat robotics? – Sergey Levine",
+          "channel": "Dwarkesh Podcast",
+          "duration": "约 71 分钟",
+          "published": "2026-12-22",
+          "slot": "night",
+          "summary": "Dwarkesh Patel 对谈 Physical Intelligence 联合创始人、UC Berkeley 教授兼深度强化学习先驱 Sergey Levine，核心追问一个尖锐问题：前沿大模型实验室会不会靠仿真环境和自动化 AI 研究员直接“吞掉”机器人赛道？Sergey 认为过去五到十年 AI 进步最大的启示，在于分清“数据问题”还是“算法问题”——仿真固然有用，但机器人面临最棘手的仍是真实物理世界的数据瓶颈，真正的拐点要等大量机器人走进现实世界、积累具身经验（embodied physical experience）后才会到来。他用个人电脑（PC）的发展作类比，畅想了未来 2–5 年通用机器人在长程复杂任务上的演进节奏，并表达了对具身智能更接近人类灵活泛化能力的乐观判断。",
+          "why": "能从世界顶级 RL 与具身智能学者口中，系统听懂“数据 vs. 算法”“仿真 vs. 真实世界反馈”的底层逻辑，跳出纯软件视角拓展对 AI 下一波浪潮的判断力。",
+          "difficulty": "中等偏难。标准清晰的美式英语，两人语速平和、思考密度高，穿插强化学习与机器人领域专业概念（如 sim-to-real、embodied experience、RL），很适合睡前慢慢听、吸收思路。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "block of clay vs. blank canvas",
+          "zh": "从一整块黏土雕琢 vs. 从空白画布起步——Dive Club 中形容与 AI 协作设计的两种起点：先让 AI 生成一大块原型再删减打磨（chisel away），还是自己从零一点点拼装。"
+        },
+        {
+          "en": "push past \"good enough\"",
+          "zh": "跨过“差不多就行”的门槛——指在 AI 几秒就能产出“看起来还行”的动效或页面时，坚持继续打磨细节、不满足于平庸初稿。"
+        },
+        {
+          "en": "shipping velocity / cadence",
+          "zh": "发布速度 / 迭代节奏——a16z 中高频提及，用来衡量模型升级与产品功能推向用户的推进频率和协作节奏。"
+        },
+        {
+          "en": "agent swarms",
+          "zh": "智能体集群 / 多智能体协作群——指多个 AI agent 并行分工协作完成复杂任务，嘉宾提出可以像“分布式经济系统”一样思考其协调机制。"
+        },
+        {
+          "en": "the machine that builds the machine",
+          "zh": "造机器的机器——黄仁勋在 No Priors 中用来比喻公司本身的组织架构与文化机制，认为它比单一爆款产品更决定长期竞争力。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-22",
       "items": [
