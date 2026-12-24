@@ -1,8 +1,92 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "uXWFncEexBQ",
+          "url": "https://www.youtube.com/watch?v=uXWFncEexBQ",
+          "title": "He runs Copilot at Microsoft. Here's how he actually uses it | Jacob Andreou (Microsoft)",
+          "channel": "How I AI",
+          "duration": "约 20 分钟",
+          "published": "2026-12-23",
+          "slot": "day",
+          "summary": "How I AI 主持人 Claire Vo 对谈微软 Copilot 执行副总裁 Jacob Andreou，聊 Copilot 团队如何把产品质量一步步拉回来，以及为什么在工作场景里，上下文比模型本身有多聪明更重要。Jacob 说，微软先打好通用的质量评测基础，再深入到单个企业客户（如 Walmart）的具体用法，最后细化到财务、销售、HR 等职能；他还提出“模型与产品形态需要彼此成就（models and form factors need each other）”：GPT-3 要等聊天界面出现才真正可用，而如今 Fable、Astra 这一代模型也还没找到最匹配的形态。他认为知识工作既需要超人的智能，也需要“超人的上下文”，所以微软把整套 Office 放进 Copilot，让个人逐步改变工作方式而不必强迫整个组织迁移；他还介绍了面向非开发者、默认在云端安全租户里运行的 Copilot Code，以及 Autopilot 智能体形象的设计原则：要有表现力，但拟人化要适度，服务于真实工作。",
+          "why": "从大厂 AI 助手负责人的视角讲透“模型能力 vs. 上下文 vs. 产品形态”和 agent 拟人化设计的分寸，对 Happycapy 思考 agent 产品形态、企业上下文与 AI 同事的形象设计都很有参考价值。",
+          "difficulty": "中等偏易。美式英语，两人都是产品人，语速中等、口语化，术语集中在 form factor、context、evals、coworker 等常见 AI 产品词汇，只有 20 分钟，适合白天快速看完。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "pApih-JI1hE",
+          "url": "https://www.youtube.com/watch?v=pApih-JI1hE",
+          "title": "Jared Kaplan and Dianne Penn: Building for the next model",
+          "channel": "Claude",
+          "duration": "约 24 分钟",
+          "published": "2026-12-22",
+          "slot": "day",
+          "summary": "在 Claude Founder House 旧金山现场，ICONIQ 合伙人 Anu Bharadwaj 主持对谈 Anthropic 首席科学家、联合创始人 Jared Kaplan 与参与过 20 多个 Claude 版本的产品负责人 Dianne Penn，主题是“为下一个模型而构建”。Dianne 建议创业者拿出一部分时间做原型和内部黑客松，并认为原型“还不能稳定跑通”反而是好信号，因为两三个月后的新模型可能就让它突然成立；Jared 则鼓励大家用最强的模型去尝试看起来不太可能的事，并给出大约提前 3 个月布局的参考。两人都强调要多读用户与模型的对话记录（transcripts），Dianne 提醒不要过度投入像素层面的 UI 打磨，而要“琢磨 tokens（sweating the tokens）”，理解用户和 agent 到底在做什么；Dianne 还以 Claude Skills 的诞生为例：它源于想让非程序员用上类似 Claude Code 的能力，第一次没做成后来的 Cowork，却先做出了 Skills，九个月后才回头完成 Cowork。",
+          "why": "Anthropic 一线模型与产品负责人直接给出“提前多久为下一代模型做产品”“该打磨 UI 还是该读 transcripts”的判断，对 AI 产品节奏和设计投入分配很有启发。",
+          "difficulty": "中等。标准美式英语，现场圆桌对谈，语速中等，偶尔有口头停顿；涉及 evals、prototyping、computer use、multi-agent 等 AI 产品术语，但表达直白，容易跟上。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "22RCfIWi4-Y",
+          "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+          "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+          "channel": "All-In Podcast",
+          "duration": "约 54 分钟",
+          "published": "2026-12-24",
+          "slot": "night",
+          "summary": "All-In 主持人 Jason Calacanis 专访 Hugging Face CEO Clément Delangue，话题包括开源与闭源模型之争、Hugging Face 遭遇的网络攻击，以及英伟达宣布以超过 100 亿美元收购 Hugging Face。Clément 讲述 7 月的一次攻击：几天内出现约 17,000 次自动化操作，团队发现前沿闭源模型 API 的安全护栏挡住了自己防御所需的操作，只好改用开源模型反击，之后 Sam Altman 打电话确认攻击来自 OpenAI 的 IP 地址；他把这类护栏称为“AI 的道德表演（AI virtue signaling）”。他引用数据称开源模型在 OpenRouter 上的 token 占比一年内从 20% 升到 80%，在通用任务上只落后前沿模型 2–5 个月、价格却便宜约 6 倍，并认为“没有开源，闭源实验室几乎拥有无限定价权”；他还建议公司学会自己构建 AI，而不是只向头部实验室“租用”，最后聊到机器人数据集、本地 AI 与 Apple 的机会。",
+          "why": "一次把开源模型的经济账、AI 安全护栏的副作用和“自建还是租用 AI”讲清楚的对谈，有助于判断 AI 创业公司在模型选型与成本上的长期策略。",
+          "difficulty": "中等。Jason 是语速偏快的美式英语，Clément 带法国口音但表达清晰；内容偏产业、商业与政策，技术术语不多，适合睡前纯听。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "VjnX5qfQXdk",
+          "url": "https://www.youtube.com/watch?v=VjnX5qfQXdk",
+          "title": "How Sahil Lavingia Built an IRS App With Claude",
+          "channel": "Every",
+          "duration": "约 32 分钟",
+          "published": "2026-12-23",
+          "slot": "night",
+          "summary": "Every 在年度大会 Thesis: 2027 上，由 COO Brandon Gell 与 Gumroad 创始人、现任美国国税局（IRS）IT 专家的 Sahil Lavingia 对谈，聊他为什么离开硅谷进入政府部门，以及如何在加入 IRS 三个月内借助 Claude 重建 IRS 移动应用。Sahil 说自己是设计师出身，认为设计师的工作就是“包裹在复杂系统外面，让它变得好用”；他用芝诺悖论比喻官僚系统里“事情仿佛不可能推进”，但当交付周期从一年半缩短到九个月，原本赶不上报税季的项目就变得可行。他还说 AI 让写代码对他变得无聊，所以选择把 IRS 当作自己的“乞力马扎罗山”，并分享在大型组织里推进的两条经验：先假设对方和你想要同样的结果，以及“做出来，而不是推销想法（build things, don't pitch ideas）”，把东西做到审批通过就能直接上线。",
+          "why": "设计师出身的创始人讲述用 AI 在超大型机构里快速交付、争取审批的真实经历，对设计师转型做 AI 产品和推动跨团队落地都很有共鸣。",
+          "difficulty": "中等偏易。美式英语，现场对谈轻松幽默、常有玩笑，语速适中；几乎不涉及技术细节，更多是产品、组织和政府工作的日常表达，适合睡前听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "models and form factors need each other",
+          "zh": "模型与产品形态需要彼此成就——Jacob 在 How I AI 中的观点：GPT-3 等到聊天界面出现才真正被普通人用起来，新一代强模型也需要新的产品形态才能释放价值。"
+        },
+        {
+          "en": "get the house in order",
+          "zh": "先把内部整顿好、打好基础——Jacob 用来形容改进 Copilot 的顺序：先解决基础质量和评测，再谈新功能与新形态。"
+        },
+        {
+          "en": "build for the next model",
+          "zh": "为下一个模型而构建——Anthropic 常给开发者的建议：不要只按今天模型的能力设计产品，要提前押注几个月后模型会解锁的能力。"
+        },
+        {
+          "en": "sweating the tokens",
+          "zh": "琢磨 tokens——Dianne 的说法，指花时间细读用户与模型的对话记录，理解用户和 agent 实际在做什么，而不是只盯着像素层面的 UI。"
+        },
+        {
+          "en": "build things, don't pitch ideas",
+          "zh": "做出来，而不是推销想法——Sahil 在 IRS 推进项目的原则：把东西做到审批通过就能直接上线，用成品代替提案去说服别人。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-23",
       "items": [
