@@ -817,9 +817,93 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "Ucpm6iBgqHI",
+          "url": "https://www.youtube.com/watch?v=Ucpm6iBgqHI",
+          "title": "Scaling Discovery Requires Forgetting: Resetting Research Agents | Paper Club",
+          "channel": "Latent Space",
+          "duration": "约 34 分钟",
+          "published": "2026-12-19",
+          "slot": "day",
+          "summary": "Latent Space Paper Club 拆解 UC Berkeley 与 Stanford 团队的论文《Scaling Discovery Requires Forgetting》，探讨为什么自动化研究型 agent 跑久了（哪怕加预算、开多 agent 并行协作）依然会撞上瓶颈。主讲人 Sparsh Jain 指出，agent 积累上下文历史后会逐渐被自己过去的尝试“锚定”，改动越来越小；而周期性地“遗忘”——清空所有搜索状态与会话历史、只保留当前最优解重新出发——在多项任务上比并行 agent 提升高达 15%、比单 agent 提升高达 39%。讨论还结合图表分析了 context reducer、搜索多样性与“遗忘是否会重复踩旧坑”的权衡。",
+          "why": "对做 agent 产品的 Happycapy 非常实用：在长任务里，如何管理上下文与重置状态，往往和给多少算力一样决定效果上限。",
+          "difficulty": "中等偏上。Paper Club 圆桌讨论风格，语速适中偏快，夹杂部分印度/美式口音；含 agent harness、context reducer、reasoning tokens 等技术词，但配合论文图表与章节容易理解。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "8DEN90VhnRo",
+          "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
+          "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+          "channel": "AI Engineer",
+          "duration": "约 25 分钟",
+          "published": "2026-12-15",
+          "slot": "day",
+          "summary": "AI Engineer 大会现场演讲，Stephen Chin 与 Cassandra Chin 演示了开源工具 Tracetoon：针对 AI 写的 PR 描述常出现“测试通过幻觉”、缺乏真实依据的问题，直接回溯 coding agent 的操作轨迹（traces），生成有据可查的 PR 说明并顺手画成四格漫画。两人还介绍了用图结构关联代码改动、决策与检查结果的 Relate，以及“强模型写稿 + 多 agent 并行复核”的流程；盲测中 Tracetoon 的 PR 获胜率超过 5:1，同时把事实错误减半、长会话 token 成本降低 28%–73%。",
+          "why": "把枯燥的 agent 执行轨迹做成“有证据链又有漫画感”的协作界面，对设计师思考 AI 过程可视化和建立用户信任很有启发。",
+          "difficulty": "中等偏易。大会双人配合演讲，标准美式英语、吐字清晰、幽默轻松；25 分钟节奏明快，适合白天边看演示边听。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "-qR0XiuQCDo",
+          "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "channel": "Latent Space",
+          "duration": "约 85 分钟",
+          "published": "2026-12-24",
+          "slot": "night",
+          "summary": "圣诞夜刚上线的新一期专访，Greptile 联合创始人兼 CEO Daksh Gupta 分享了他们目前每天处理全 GitHub 约 2% 的 PR、服务 10,000 家公司的实战经验，以及刚发布的 Greptile v6 与 Validation Bench。他聊到很多客户比官方更早把“审查机器人 + 编码 agent 自动修改”串成闭环（即后来的 Grep Loop），但也点出一个关键差异：人类看到吹毛求疵的意见会翻个白眼跳过，agent 却可能老老实实把原本好好的代码改坏。他认为 AI 时代的 PMF 是“租来的、随时会过期”，每条产品洞察大约三个月就贬值，因此团队必须不断删改产品，并把软件逐步做成帮客户“承接风险”的生意。",
+          "why": "一线 AI 创业者对“PMF 会迅速贬值”“从客户野路子里长出核心功能”“agent 闭环里的副作用”讲得非常坦诚，对 Happycapy 产品演进很有共鸣。",
+          "difficulty": "中等。美式英语，语速中等偏快但非常自然口语化；前段有代码审查指标（precision/recall、semantic cache），中后段偏创业与商业思考，睡前纯听很顺畅。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "jYb8SDka3aw",
+          "url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
+          "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
+          "channel": "Lenny's Podcast",
+          "duration": "约 72 分钟",
+          "published": "2026-12-22",
+          "slot": "night",
+          "summary": "Suno 首席产品官 Jack Brody（前 Snap 设计与产品负责人）做客 Lenny's Podcast，谈 AI 如何改变“先锁定一个狭窄目标用户”的产品常识，以及 Suno 如何把创作做成日常娱乐。他也讲到版权争议之后与唱片公司合作、用偏好数据改进模型，以及品味为什么很难被总体偏好替代。",
+          "why": "从设计师成长为消费级 AI 公司产品负责人的视角，聊好品味、产品飞轮和 AI 时代的招聘，和设计师兼创始人的背景很契合。",
+          "difficulty": "偏易到中等。标准美式英语，Lenny 节奏沉稳，Jack 表达清晰、案例具体，几乎没有晦涩工程术语，非常适合睡前纯听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "ephemeral and rented (PMF)",
+          "zh": "短暂且“租来的”（Greptile CEO 形容 AI 时代的 PMF 并非一劳永逸，随时可能流失）"
+        },
+        {
+          "en": "a depreciating asset",
+          "zh": "贬值资产（节目中指 AI 产品洞察每过三个月就会失效，不能吃老本）"
+        },
+        {
+          "en": "nitpick",
+          "zh": "吹毛求疵的小挑刺（人类评审会忽略 nitpick，但 coding agent 可能会照单全收把好代码改坏）"
+        },
+        {
+          "en": "anchored to past attempts",
+          "zh": "被过去的尝试所锚定（论文中形容研究型 agent 积累过多上下文后思维固化、难以跳出局部最优）"
+        },
+        {
+          "en": "offload risk onto a vendor",
+          "zh": "把风险转嫁给供应商（Daksh 认为很多基础设施与安全软件的本质价值在于帮客户兜底风险）"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-24",
       "items": [
