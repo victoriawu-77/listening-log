@@ -817,9 +817,93 @@
   <script>
     let DATA = {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "id": "8qaJcrhTraA",
+          "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+          "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+          "channel": "AI Engineer",
+          "duration": "约 40 分钟",
+          "published": "2026-12-13",
+          "slot": "day",
+          "summary": "Baseten 的 Francisco Javier Arceo 演示了基于 Rust 与 vLLM 构建的开源服务端项目 vLLM Agentic API：团队可以继续使用 Codex、Claude Code 等熟悉的 coding harness，同时把底层模型推理、会话状态（previous_response_id）、内置工具执行、文件检索与上下文压缩（compaction）全部收归自有基础设施。演讲沿着客户端与服务端双向拆解了 agent loop 的请求流转，现场演示了 Codex + vLLM 修复代码，并讨论了上下文压缩后该保留什么信息，以及如何通过 Kubernetes 与解耦式部署（disaggregated serving）支撑更大规模的 agent 集群。",
+          "why": "对做 agent 产品的 Happycapy 很实用：当团队既想保留顺手的 agent harness、又想掌控底层推理成本与长任务状态管理时，这套架构拆解非常清晰。",
+          "difficulty": "中等偏上。技术大会现场演讲，美式英语语速适中偏快；含 harness、disaggregated serving、compaction、stateful responses 等系统工程词，但配合架构图、请求追踪与现场代码演示很好跟进。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "EgWnOHcr_XQ",
+          "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
+          "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+          "channel": "Y Combinator",
+          "duration": "约 29 分钟",
+          "published": "2026-12-22",
+          "slot": "day",
+          "summary": "在 YC Startup School 台北场，东南亚支付基础设施公司 Xendit（YC S15，现年处理约 700 亿美元支付、覆盖七国）联合创始人兼 CEO Moses Lo 与 YC 合伙人 Ankit Gupta 对谈。他复盘了团队从黑客松起步、历经两次转型（从比特币汇款到电子钱包，再到像搭乐高一样拼出支付 API）的实战过程，并谈到真正找到 PMF 时的切身体感。中后段他重点分享了从“做产品”转向“建组织”的心得，以及如何在强监管的金融行业里通过专门的实验团队把 AI 真正落地到业务中。",
+          "why": "29 分钟节奏紧凑，从“乐高式模块化 API”到“在强监管业务里设独立实验团队试水 AI”，对处于产品迭代与组织搭建期的创始人很有共鸣。",
+          "difficulty": "偏易到中等。炉边对谈形式，英语清晰自然、语速平稳，几乎没有晦涩技术术语，白天边看画面边听创业故事很轻松。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "utTTa5vPlrw",
+          "url": "https://www.youtube.com/watch?v=utTTa5vPlrw",
+          "title": "Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards",
+          "channel": "20VC with Harry Stebbings",
+          "duration": "约 54 分钟",
+          "published": "2026-12-22",
+          "slot": "night",
+          "summary": "20VC 年终特别节目，Harry Stebbings 邀请 SaaS 老牌投资人 Jason Lemkin 与 Scale Venture Partners 合伙人 Rory O’Driscoll 一起评选 2026 年度创业大奖，覆盖年度创始人、突破新星、年度逆袭、年度产品与年度最大意外等十余个奖项。年度创始人环节，Rory 和 Harry 因执行力把票投给 Anthropic 的 Dario Amodei，Jason 则力挺借基础模型重塑增长的 Palantir；突破与逆袭奖项则聚焦如何跑赢大模型同质化，点名剖析了 ElevenLabs、Pika、Higgsfield、Kalshi，以及在大厂跟进 AI 搜索后转向企业级市场实现逆袭的 Perplexity 与加速回暖的 Snowflake。",
+          "why": "年底复盘 2026 硅谷最受瞩目的 AI 公司与产品，信息密度高又带点吐槽娱乐感，能快速对齐一级市场对“如何避免被基础模型吃掉”的最新判断。",
+          "difficulty": "中等。英美口音混搭（Harry 为英式口音，两位嘉宾为美式口音），三人圆桌互抛观点、语速偏快，带有大量创投圈口语和颁奖梗，适合睡前当商业脱口秀纯听。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "3lLpaKWWtYQ",
+          "url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ",
+          "title": "Why the Biggest Winners in Tech Can Still Be Underestimated",
+          "channel": "a16z",
+          "duration": "约 52 分钟",
+          "published": "2026-12-17",
+          "slot": "night",
+          "summary": "a16z 的 Jen Kha 与 David George 对话 StepStone Group 风险投资与成长期股权合伙人 Brian Borton，探讨为什么只凭“基金规模变大”就看衰顶级 VC 忽略了资产类别的结构性扩张。Borton 结合幂律回报与“控球权（ball control）”分析指出，由于头部科技公司保持私有化的时间越来越长，且 AI、机器人、国防与医疗等领域虽然资本密集但资本回报率极高，真正的大赢家依然容易被低估。三人还聊到“达成共识并非贬义词”、AI 并购整合（AI roll-ups），以及顶级投资人为什么更看重产品周期而非盲目择时资本周期。",
+          "why": "从顶级 LP 视角看 AI 资本周期、泡沫担忧与产品周期，有助于创始人理解投资人如何评估“高投入但高回报”的赛道与长期复利。",
+          "difficulty": "偏易到中等。标准美式英语，语速沉稳克制、不抢话，含少量创投术语（power law、ball control、capital cycle、AI roll-ups），整体非常平静耐听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "own your inference",
+          "zh": "掌控自己的模型推理层（AI Engineer 演讲主题，指在保留熟悉 coding harness 的同时把开源模型推理与状态管理握在自己手里）"
+        },
+        {
+          "en": "disaggregated serving",
+          "zh": "解耦式推理部署（将大模型推理的不同阶段拆分到独立基础设施上扩展，用于支撑大规模 agent 集群）"
+        },
+        {
+          "en": "outrun commoditization",
+          "zh": "跑赢同质化（20VC 年度复盘中形容 AI 创业公司在大模型步步紧逼下抢先建立品类壁垒）"
+        },
+        {
+          "en": "consensus isn't a dirty word",
+          "zh": "达成“共识”并不是贬义词（a16z 对谈中探讨为什么有时重仓市场公认的头部赢家反而能吃到幂律红利）"
+        },
+        {
+          "en": "product cycle vs. capital cycle",
+          "zh": "产品周期 vs. 资本周期（StepStone 合伙人强调顶级投资人看重技术与产品的真实演进周期，而非试图择时资本热度）"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-25",
       "items": [
