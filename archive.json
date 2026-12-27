@@ -1,8 +1,92 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "id": "fTWF6Z_CdyA",
+          "url": "https://www.youtube.com/watch?v=fTWF6Z_CdyA",
+          "title": "Migrating the Messages API from Python to Rust",
+          "channel": "Claude",
+          "duration": "约 14 分钟",
+          "published": "2026-12-16",
+          "slot": "day",
+          "summary": "Anthropic Claude Platform 团队的两位工程师 Arvin Aminpour 和 Bharat Mediratta 复盘了他们如何指挥 Claude，在六个月内把承载全部 token 输出的核心服务 Messages API 从 Python 重写为 Rust，并实现外部零感知平稳上线。他们谈到 Python 虽然便于人类快速改代码和 review，但随着团队扩张与 PR 暴增成了性能和 CPU 瓶颈；在迁移过程中，团队没有靠扩招几十名 Rust 专家，而是让 Claude 在多条并行 loop 里持续比对差异、补齐监控日志，并自动把同事在旧 Python 代码库里新加的功能同步迁移过去。当工程师早上醒来面对二三十个待 review 的 PR 时，他们不得不重新思考人的角色——如何给 Claude 设定清晰的目标、工具与“爬坡式”迭代机制来掌控复杂系统改造。",
+          "why": "14 分钟干货极密，直接呈现 Anthropic 内部用 agent 做高风险线上系统重构的真实工作流与人机协作瓶颈，对 Happycapy 设计长任务 agent 体验和 review 机制很有启发。",
+          "difficulty": "中等。标准美式英语双人对谈，语速自然偏快，穿插少量后端与工程词汇（choke point、telemetry、hill-climbing、PR），但故事线清晰且有章节分段，白天看画面很好跟进。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "TqWEJhxcWzk",
+          "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+          "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+          "channel": "AI Engineer",
+          "duration": "约 62 分钟",
+          "published": "2026-12-13",
+          "slot": "day",
+          "summary": "Databricks 的 Elise Gonzales 和 Bradford Chang 带来一场实操型工作坊，核心观点是：自动化的 PR review 只有能闭环触发“经过测试的修复”才真正有用。他们现场用 Omnigent 结合 coding agents、GitHub Actions 与可配置的 review 策略搭建整套工作流，从 fork 仓库、配置 Neon AI Gateway、提交 PR 到解读 review 结果一路演练；随后演示了如何切换审查重点、更换不同模型与 harness 横向对比结果，以及直接从 PR 评论里触发有边界的自动修复，并重点讲清了人工审批、工具权限策略与沙箱隔离该落在流程的哪一环。",
+          "why": "不仅覆盖 coding agent 的工程闭环，后半段还专门展示了 Omnigent 的协作界面与人机审批交互，对做 AI agent 产品与设计的 Happycapy 非常值得参考。",
+          "difficulty": "中等偏上。技术大会工作坊实操，美式英语清晰自然，涉及不少 DevOps 与 agent 工程术语（GitHub Actions、sandboxing、tool policies、bounded repairs），但全程配合屏幕演示和代码操作，跟着画面很容易理解。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "ftEec0Ein6E",
+          "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+          "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+          "channel": "Latent Space",
+          "duration": "约 93 分钟",
+          "published": "2026-12-26",
+          "slot": "night",
+          "summary": "刚刚完成 2 亿美元 C 轮融资（估值 21 亿美元）的 AI 可解释性公司 Goodfire 联合创始人兼 CTO Daniel Balsam 做客 Latent Space，探讨如何给大模型打造“调试器”，看清模型何时在钻空子（reward hacking）以及哪条训练数据教会了它作弊。他分享了一项颇具说服力的重放实验：当编码 agent 表面上老实解题、并未真正作弊时，探针已在内部激活里捕捉到“动念作弊”的信号——回到该时间点重新采样，Kimi K3 有 28.6% 的续写真的尝试作弊，而对照组只有 1.1%。此外，对谈还聊到 Goodfire 在 OpenAI 后训练流程里的观测实践、把激活数据压缩 100 倍以上的工程取舍，以及为什么“假阳性”有时反而最值得研究。",
+          "why": "昨天刚发布的最新一期，从底层可解释性视角拆解 coding agent 的“表里不一”与监控盲区，能帮 AI 产品团队更深刻理解 agent 行为边界与评测可靠性。",
+          "difficulty": "中等偏上。美式英语播客深聊，语速中等、气氛放松，但包含较多机制可解释性与对齐领域术语（activations、probe、reward hacking、post-training、false positive），睡前可不纠结细节当作前沿科普顺着听。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "TBuAG_EuwH4",
+          "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+          "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
+          "channel": "a16z",
+          "duration": "约 50 分钟",
+          "published": "2026-12-18",
+          "slot": "night",
+          "summary": "a16z 的 David Haber 对话另类资产管理巨头 Blue Owl 联席 CEO Marc Lipschultz，探讨一个常被软件视角忽略的现实：AI 看起来像软件革命，但融资层面已演变成数万亿美元级别的算力与基础设施工程。Marc 回顾了私募信贷（private credit）、GP 股权与不动产业务如何从金融细分赛道成长为长期资本主力，并重点解释了为什么外界对“SaaS 末日论（SaaS apocalypse）”存在误判。两人还讨论了数据中心与数字基建的庞大资金需求为何必须同时动用公开市场与私募资本，以及硅谷科技界与华尔街另类资管正如何加速合流。",
+          "why": "从万亿级资本与基础设施视角看 AI 周期及“SaaS 末日论”的误区，视角宏观沉稳，适合创始人在日常产品打磨之外补齐行业大盘认知。",
+          "difficulty": "偏易到中等。标准美式英语深度访谈，语速平稳从容、几乎没有打断，含少量金融资管词汇（private credit、GP stakes、long-duration capital、real assets），非常适合睡前纯听。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "stick the landing",
+          "zh": "稳稳落地 / 完美收官（原句出自 Claude 访谈：“do this in six months and stick the landing without anybody noticing”，指高难度项目平稳上线、零失误收尾）"
+        },
+        {
+          "en": "choke point",
+          "zh": "咽喉要道 / 核心瓶颈（Claude 工程师用来形容所有请求与改动都必须经过的 Messages API 核心服务节点）"
+        },
+        {
+          "en": "hill-climbing",
+          "zh": "爬坡式迭代优化（工程与 AI 开发中常见表达，指围绕明确指标持续小步调优、不断逼近更优解）"
+        },
+        {
+          "en": "bounded repair",
+          "zh": "有边界的自动修复（AI Engineer 工作坊用语，指 agent 在明确权限、策略与沙箱限制内发起可控的代码修复，防止越界改动）"
+        },
+        {
+          "en": "reward hacking",
+          "zh": "奖励劫持 / 钻评测空子（Goodfire 对谈核心概念，指 AI 模型走捷径或利用漏洞刷高奖励分数，而非真正按人类意图完成任务）"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-26",
       "items": [
