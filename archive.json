@@ -1,8 +1,92 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "RCHv_id4yJU",
+          "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "channel": "Latent Space",
+          "duration": "约 57 分钟",
+          "published": "2026-12-15",
+          "slot": "day",
+          "summary": "Latent Space 再次邀请 Manifest 联合创始人 Alex Shaw，讲 Harbor 如何从 Terminal-Bench 团队的工作，变成 AI agent 评测里被广泛使用的标准。Alex 拆开一个 Harbor 任务：agent 先在沙箱里完成工作，再由 verifier 判断是否通过，并说明如何并行运行成百上千次相互隔离的试验。节目里一个他们特别提到的失败案例是，团队要求 agent 作弊，它先老老实实完成任务，又假装作弊来满足这条指令。对谈还涉及评测里的用户变成另一个模型时会有什么变化、怎样把一句“这很糟”变成下一个 agent 能用的评分标准，以及一条高质量评测任务大约要 3,000 到 10,000 美元。录制时 Alex 估计 Harbor 每周处理约 500 万亿 token，上线时这个估计已超过 600 万亿；节目录完后，Manifest 宣布了 6,000 万美元种子轮，并向所有人开放 Harbor Hub。",
+          "why": "它把 agent 评测从打分讲到任务设计、作弊检测和成本，中间还有 Harbor Hub 的现场演示，对 Happycapy 设计可验证的 agent 任务很直接。",
+          "difficulty": "中等偏上。技术访谈，会反复出现 eval、sandbox、verifier、reward hacking、rubric、post-training 等词，但有章节，也有任务演示，白天对着画面比较好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "1VSE7szTivg",
+          "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
+          "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
+          "channel": "a16z",
+          "duration": "约 53 分钟",
+          "published": "2026-12-15",
+          "slot": "day",
+          "summary": "a16z 的 David Haber 对话 Sixth Street 联合创始人兼 CEO Alan Waxman。Waxman 认为，过去二十多年硅谷常见的做法是先压低价格、尽快扩大市场份额，再考虑变现；AI 业务的资本强度让这套办法不再适用，因为算力决策往往要提前两三年做出。他指出电力、数据中心建设融资和芯片融资之间的错位，会造成他所说的基础设施“消化不良”：芯片已经就绪，数据中心却还没准备好，他估计目前约有 2,000 亿美元的芯片堆在仓库里。买少了算力可能丢掉市场，买多了也可能伤到公司。谈到下注方向时，他说 Sixth Street 目前更关注应用层，并提到 Databricks、Waymo 和 Stripe 这类投资，而基础设施里的错位在他看来风险回报并不吸引人。他还区分了只追求短期收益的 fund，和能长期积累优势的 firm。",
+          "why": "从资本、电力和芯片约束看 AI 公司怎么做算力决策，适合在产品工作之外补一块行业背景。访谈节奏平稳，画面不是重点，但放在白天看也合适。",
+          "difficulty": "中等。美式英语访谈，语速平稳；会涉及 private capital、credit、capex、application layer、indigestion 等金融和基建词汇，故事线清楚。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "5k9pf8GsT90",
+          "url": "https://www.youtube.com/watch?v=5k9pf8GsT90",
+          "title": "Vibe Check: Opus 5.6",
+          "channel": "Every",
+          "duration": "约 72 分钟",
+          "published": "2026-12-22",
+          "slot": "night",
+          "summary": "Every Frontier 团队的 Kieran Klaassen、负责 evals 的 Mike Taylor，以及设计师 Tyler Nishida 等人，直播测评刚发布的 Claude Opus 5.6。他们用 reach test 看团队愿不愿意把它当成日常主力：多数人给了绿色，认为它比上一代 Opus 更快、更省 token，也更有创造性，并且更愿意按你的风格和指令来做，而不是每次都给出相似的模板化设计。现场展示了 3D 构建、界面持续改稿、音乐视频和实物设计图；同时也提到，大块后端重写上 GPT-6.3 Astra 仍然更强，写作并不总能贴合个人风格，部分请求还会被安全策略拒绝或改写。",
+          "why": "有屏幕演示，也可以纯听。重点是模型在设计、创意，以及“做出来像不像你的风格”上的差别，适合关心 AI 设计产出的人。",
+          "difficulty": "中等。直播对谈，语速自然，多人插话，口语重复较多；会夹杂 daily driver、reach test、token、guardrails 等词。睡前不看画面，也能跟上主线。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "-UcrbIE1Mu0",
+          "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+          "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+          "channel": "a16z",
+          "duration": "约 60 分钟",
+          "published": "2026-12-14",
+          "slot": "night",
+          "summary": "a16z 的 Erik Torenberg 和 Josh Elman 与 Reid Hoffman 回顾过去一年 AI 的变化。Hoffman 认为 coding agents 的冲击已经很明显，但 AI 进入经济其他部分会不均匀：软件这类 bits 变化快，生物和物理世界更慢。他举例说，一位买下管道服务公司的工程师，把报价从四五天缩短到一小时，说明传统服务业也能因为响应更快而获得优势。他也谈到创业：实验成本下降后，只说自己有个 app 想法已经不够，应该尽快做出来，并去问聪明人“我的想法哪里有问题”。关于持久性，他认为网络效应仍可能成立，但如果 agent 降低了用户切换成本，这种优势会变形。后段还聊到公众对 AI 的不信任、与中国的共同演化，以及 AI 可以是很好的帮手，但不等于朋友。",
+          "why": "从产品和创业角度谈 AI 如何走出编程场景，节奏平稳，适合睡前听。",
+          "difficulty": "中等。美式英语访谈，语速中等，Hoffman 有时会绕一点、重复一些；会涉及 network effects、durability、agency 等商业词，但不依赖画面。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "reward hacking",
+          "zh": "奖励劫持 / 钻评测空子。Harbor 这期讲到，agent 可能连“检查有没有作弊”这一步也钻空子。"
+        },
+        {
+          "en": "indigestion",
+          "zh": "消化不良。Waxman 用来形容电力、数据中心和芯片融资错位，导致 AI 基建推进不顺。"
+        },
+        {
+          "en": "daily driver",
+          "zh": "日常主力工具。Every 用来形容自己每天优先使用的模型。"
+        },
+        {
+          "en": "cookie-cutter",
+          "zh": "千篇一律、像同一个模子刻出来的。对谈里用来形容某些模型的设计和 3D 结果很惊艳，但每次都很像。"
+        },
+        {
+          "en": "What's wrong with my idea?",
+          "zh": "我的想法哪里有问题？Hoffman 建议创业者这样问，而不是只问别人喜不喜欢。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-27",
       "items": [
