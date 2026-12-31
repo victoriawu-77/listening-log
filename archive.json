@@ -1,8 +1,74 @@
 {
   "title": "Listening Log / 视听日志",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "Lenny daily English listening routine + conversation summaries",
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "id": "dLkKtVchXYU",
+          "url": "https://www.youtube.com/watch?v=dLkKtVchXYU",
+          "title": "AI Computers | Stratechery by Ben Thompson",
+          "channel": "Stratechery",
+          "duration": "约 24 分钟",
+          "published": "2026-12-20",
+          "slot": "day",
+          "summary": "Ben Thompson 朗读并展示他的文章《AI Computers》。他没有把新买的 MacBook Pro 当成最典型的 AI 电脑，而是介绍工作台上的一台 Raspberry Pi 5：配麦克风、摄像头、屏幕和脚踏板，左踏板拍照，中间踏板说话，右踏板翻到下一步，让工作台本身成为 agent 的延伸。他认为和 agent 协作不是在多台设备之间同步状态，而是随时从任何设备查看一个住在云端的连续过程，所以本地算力可以很少。他也不同意 Apple 把 iPhone 说成“智能个人中枢”，认为手机并不是智能所在的中心，AI 在云端。",
+          "why": "这期用工作台、脚踏板和屏幕上的任务列表，具体讲 agent 时代的设备形态和交互，适合对照 Happycapy 这类 AI 产品该把界面放在哪里、怎样减少操作步骤。",
+          "difficulty": "中等。Ben 是清晰的美式叙述，语速平稳，像在读文章；会有 thin client、digital hub、agent 这类词，但配合画面和实物演示比较好跟。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "XDD_2K6WXk4",
+          "url": "https://www.youtube.com/watch?v=XDD_2K6WXk4",
+          "title": "The Predictions I Got Completely Wrong in 2026 (and 5 I Got Right!)",
+          "channel": "Every",
+          "duration": "约 47 分钟",
+          "published": "2026-12-30",
+          "slot": "day",
+          "summary": "Natalia 和 Every CEO Dan Shipper 复盘他在 2026 年初的 AI 预测，最后计为大约五对三错。Dan 认为“agent native”大体成立：用户能做的事，agent 也应能做，许多 SaaS 已提供 MCP 或 CLI；但他原先设想的“Claude Code in a trench coat”，也就是把 agent 放在软件核心、让按钮去调用 agent，并没有成为常见做法，因为写功能已经很快，核心里放 agent 反而更慢更贵。他曾预测 Cursor 会失速，后来承认它完成了转向，并以 600 亿美元被收购；也发现比起每人一个个人 agent，一个共享上下文和工具的公司 agent 更有用。他还认为 AI 没有带来大规模失业，而是制造了更多工作，并且在功能性内容上，他有时更愿意读 AI 写的东西。",
+          "why": "这期直接复盘 agent 原生软件，以及公司级 agent 和个人 agent 的差别，适合对照 Happycapy 思考怎么让 agent 成为软件的用户。",
+          "difficulty": "中等。两人对谈，语速自然，口语轻松，有玩笑；术语包括 agent native、MCP、CLI、innovator's dilemma，但不算密集。",
+          "expressions": [],
+          "summary_quality": "full"
+        },
+        {
+          "id": "RlczppXDDs8",
+          "url": "https://www.youtube.com/watch?v=RlczppXDDs8",
+          "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+          "channel": "Latent Space",
+          "duration": "约 87 分钟",
+          "published": "2026-12-30",
+          "slot": "night",
+          "summary": "Latent Space 对话 Commure 联合创始人兼 CTO Dhruv Parthasarathy，讲 AI agent 如何进入美国医疗的预约、记录和保险结算。他说 Commure 的 agent 已经撰写并发送约 70% 的保险申诉，约 90% 的门户查询也由 agent 完成；但保险公司那边也可能是另一个 agent 在接电话，有的合同还禁止机器人来电。他认为真正值钱的不是把电话自动化，而是一开始就把理赔提交干净，因为一旦进入拒赔后的来回扯皮，这笔钱的预期价值已经明显下降。他还说 AI 让错误的工程决策能更快、更大规模地发生，所以坏决策的成本上升；面向客户落地的 forward deployed engineering 也不是一阵风。",
+          "why": "从真实业务流程看 agent 部署、对抗和产品边界，适合睡前听，也能提醒做 agent 产品时，价值往往在把流程一次做对，而不是只把沟通自动化。",
+          "difficulty": "中等偏上。对谈口语多，有重复和打断；医疗结算词较多，如 claims、appeals、payers、revenue cycle、ambient scribe，但不需要医学背景也能跟上主线。",
+          "expressions": [],
+          "summary_quality": "full"
+        }
+      ],
+      "expressions": [
+        {
+          "en": "thin is in",
+          "zh": "轻客户端正当时。Ben 用它说明 agent 的工作发生在云端，本地设备不必承担主要计算。"
+        },
+        {
+          "en": "Claude Code in a trench coat",
+          "zh": "换了个外壳的 Claude Code。Dan 曾以为应用会把 agent 放在核心，结果这种形态并不普遍。"
+        },
+        {
+          "en": "two slice team",
+          "zh": "两人小队。Dan 借用“两人分两片披萨”的说法，指一个快速试错的 pirate，加一个把系统做稳的 architect。"
+        },
+        {
+          "en": "arms race",
+          "zh": "军备竞赛。Dhruv 用它形容诊所的 agent 和保险公司的 agent 互相较量。"
+        }
+      ],
+      "day_assignment": "confirmed"
+    },
     {
       "date": "2026-12-30",
       "items": [
